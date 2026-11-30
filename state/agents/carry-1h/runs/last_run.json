@@ -1,5 +1,5 @@
 {
-  "t": "2026-11-30T05:05:57Z",
+  "t": "2026-11-30T06:05:54Z",
   "agent": "carry-1h",
   "tf": "1h",
   "mode": "paper",
@@ -16,7 +16,7 @@
   "open_proposals": [],
   "throttle": {
     "multiplier": 1.0,
-    "drawdown_pct": 1.9890495327044757,
+    "drawdown_pct": 1.6806347570216393,
     "halt": false,
     "peak": 1000.7171516561625
   },
@@ -45,10 +45,10 @@
       "close": null,
       "trigger": null,
       "why": "funding 3.3%/yr (281h mean)",
-      "vol_m": 29.91663815081001,
-      "funding_pct": 3.3288735715302495,
+      "vol_m": 30.28347347925999,
+      "funding_pct": 3.334726249110321,
       "days": null,
-      "mark": 60542.0
+      "mark": 59981.0
     },
     {
       "coin": "ETH",
@@ -60,13 +60,13 @@
       "line": null,
       "close": null,
       "trigger": null,
-      "why": "funding 2.6%/yr (281h mean)",
-      "vol_m": 12.042207058030002,
-      "funding_pct": 2.6233528355871885,
+      "why": "funding 2.7%/yr (281h mean)",
+      "vol_m": 13.426937994290002,
+      "funding_pct": 2.6640488028469753,
       "days": null,
-      "mark": 1688.7
+      "mark": 1671.6
     }
   ],
-  "equity": 981.7005313859521,
-  "hours_local": "00:05 EST"
+  "equity": 981.7751136874521,
+  "hours_local": "01:05 EST"
 }
