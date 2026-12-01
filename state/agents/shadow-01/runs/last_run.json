@@ -1,5 +1,5 @@
 {
-  "t": "2026-11-30T02:06:11Z",
+  "t": "2026-12-01T00:06:03Z",
   "agent": "shadow-01",
   "tf": "1d",
   "mode": "paper",
@@ -30,7 +30,7 @@
   "open_proposals": [],
   "throttle": {
     "multiplier": 1.0,
-    "drawdown_pct": 5.593714273158139,
+    "drawdown_pct": 6.126686926883622,
     "halt": false,
     "peak": 1000.0
   },
@@ -44,7 +44,7 @@
     "entered": 0
   },
   "summary": [
-    "BTC weekly Bearish · daily Bearish · data 126 min after the bar close",
+    "BTC weekly Bearish · daily Bearish · data 6 min after the bar close",
     "long-short book: between rebalances (next on 2026-12-03); 16 names held as they drift",
     "evaluated 16 names · 0 triggers · 0 refused · 0 proposed · 0 entered · 16 open"
   ],
@@ -57,13 +57,13 @@
       "h4": null,
       "range": null,
       "line": null,
-      "close": 0.05745,
+      "close": 0.059295,
       "trigger": null,
       "why": "long leg, held between rebalances",
       "vol_m": null,
-      "funding_pct": -0.0712188,
+      "funding_pct": 10.950000000000001,
       "days": 200,
-      "mark": 0.057127
+      "mark": 0.059154
     },
     {
       "coin": "SUI",
@@ -73,13 +73,13 @@
       "h4": null,
       "range": null,
       "line": null,
-      "close": 0.65648,
+      "close": 0.66997,
       "trigger": null,
       "why": "long leg, held between rebalances",
       "vol_m": null,
-      "funding_pct": -1.6978632,
+      "funding_pct": 3.837318,
       "days": 200,
-      "mark": 0.65246
+      "mark": 0.66834
     },
     {
       "coin": "TAO",
@@ -89,13 +89,13 @@
       "h4": null,
       "range": null,
       "line": null,
-      "close": 185.34,
+      "close": 183.31,
       "trigger": null,
       "why": "long leg, held between rebalances",
       "vol_m": null,
-      "funding_pct": -8.8982328,
+      "funding_pct": 10.950000000000001,
       "days": 200,
-      "mark": 184.397
+      "mark": 182.51
     },
     {
       "coin": "ADA",
@@ -105,13 +105,13 @@
       "h4": null,
       "range": null,
       "line": null,
-      "close": 0.14424,
+      "close": 0.14723,
       "trigger": null,
       "why": "long leg, held between rebalances",
       "vol_m": null,
-      "funding_pct": -30.258879600000004,
+      "funding_pct": 10.950000000000001,
       "days": 200,
-      "mark": 0.143335
+      "mark": 0.14728
     },
     {
       "coin": "ENA",
@@ -121,13 +121,13 @@
       "h4": null,
       "range": null,
       "line": null,
-      "close": 0.099525,
+      "close": 0.10399,
       "trigger": null,
       "why": "short leg, held between rebalances",
       "vol_m": null,
-      "funding_pct": 9.6681492,
+      "funding_pct": 10.950000000000001,
       "days": 200,
-      "mark": 0.099151
+      "mark": 0.10361
     },
     {
       "coin": "LINK",
@@ -137,13 +137,13 @@
       "h4": null,
       "range": null,
       "line": null,
-      "close": 9.1515,
+      "close": 9.2056,
       "trigger": null,
       "why": "long leg, held between rebalances",
       "vol_m": null,
-      "funding_pct": -13.126246799999999,
+      "funding_pct": 10.950000000000001,
       "days": 200,
-      "mark": 9.09115
+      "mark": 9.1966
     },
     {
       "coin": "ZEC",
@@ -153,13 +153,13 @@
       "h4": null,
       "range": null,
       "line": null,
-      "close": 751.91,
+      "close": 845.14,
       "trigger": null,
       "why": "short leg, held between rebalances",
       "vol_m": null,
       "funding_pct": 10.950000000000001,
       "days": 200,
-      "mark": 762.2657
+      "mark": 838.74
     },
     {
       "coin": "BNB",
@@ -169,13 +169,13 @@
       "h4": null,
       "range": null,
       "line": null,
-      "close": 554.9,
+      "close": 554.46,
       "trigger": null,
       "why": "short leg, held between rebalances",
       "vol_m": null,
-      "funding_pct": 4.8052980000000005,
+      "funding_pct": 6.375265199999999,
       "days": 200,
-      "mark": 553.195
+      "mark": 553.13
     },
     {
       "coin": "ETH",
@@ -185,13 +185,13 @@
       "h4": null,
       "range": null,
       "line": null,
-      "close": 1655.5,
+      "close": 1664.9,
       "trigger": null,
       "why": "short leg, held between rebalances",
       "vol_m": null,
       "funding_pct": 10.950000000000001,
       "days": 200,
-      "mark": 1651.0
+      "mark": 1660.0
     },
     {
       "coin": "LIT",
@@ -201,13 +201,13 @@
       "h4": null,
       "range": null,
       "line": null,
-      "close": 2.8615,
+      "close": 2.8825,
       "trigger": null,
       "why": "short leg, held between rebalances",
       "vol_m": null,
       "funding_pct": 10.950000000000001,
       "days": 200,
-      "mark": 2.8317
+      "mark": 2.8665
     },
     {
       "coin": "NEAR",
@@ -217,13 +217,13 @@
       "h4": null,
       "range": null,
       "line": null,
-      "close": 2.961,
+      "close": 3.1452,
       "trigger": null,
       "why": "long leg, held between rebalances",
       "vol_m": null,
       "funding_pct": 10.950000000000001,
       "days": 200,
-      "mark": 2.95341
+      "mark": 3.1353
     },
     {
       "coin": "SOL",
@@ -233,13 +233,13 @@
       "h4": null,
       "range": null,
       "line": null,
-      "close": 71.354,
+      "close": 72.541,
       "trigger": null,
       "why": "long leg, held between rebalances",
       "vol_m": null,
-      "funding_pct": 3.7136268,
+      "funding_pct": 10.950000000000001,
       "days": 200,
-      "mark": 71.0855
+      "mark": 72.335
     },
     {
       "coin": "TRUMP",
@@ -249,13 +249,13 @@
       "h4": null,
       "range": null,
       "line": null,
-      "close": 0.70876,
+      "close": 0.74616,
       "trigger": null,
       "why": "short leg, held between rebalances",
       "vol_m": null,
-      "funding_pct": -105.3163992,
+      "funding_pct": -43.53141840000001,
       "days": 200,
-      "mark": 0.69353
+      "mark": 0.74513
     },
     {
       "coin": "VVV",
@@ -265,13 +265,13 @@
       "h4": null,
       "range": null,
       "line": null,
-      "close": 25.656,
+      "close": 24.403,
       "trigger": null,
       "why": "long leg, held between rebalances",
       "vol_m": null,
       "funding_pct": 10.950000000000001,
       "days": 200,
-      "mark": 25.341
+      "mark": 24.15
     },
     {
       "coin": "XMR",
@@ -281,13 +281,13 @@
       "h4": null,
       "range": null,
       "line": null,
-      "close": 409.65,
+      "close": 394.0,
       "trigger": null,
       "why": "short leg, held between rebalances",
       "vol_m": null,
       "funding_pct": 10.950000000000001,
       "days": 200,
-      "mark": 409.51
+      "mark": 391.58
     },
     {
       "coin": "ZRO",
@@ -297,15 +297,15 @@
       "h4": null,
       "range": null,
       "line": null,
-      "close": 1.1398,
+      "close": 1.1339,
       "trigger": null,
       "why": "short leg, held between rebalances",
       "vol_m": null,
       "funding_pct": 10.950000000000001,
       "days": 200,
-      "mark": 1.1214
+      "mark": 1.1274
     }
   ],
-  "equity": 944.0619296881603,
-  "hours_local": "21:06 EST"
+  "equity": 938.6431752106449,
+  "hours_local": "19:06 EST"
 }
