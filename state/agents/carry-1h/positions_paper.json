@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T01:06:11.737702Z",
+  "updated": "2026-12-01T02:06:13.564974Z",
   "mode": "paper",
   "positions": {
     "BTC": {
@@ -13,13 +13,13 @@
       "book": "carry",
       "opened": "2026-10-15T00:08:02Z",
       "opened_ts": 1792022882,
-      "last_funding_ts": 1796086800115,
+      "last_funding_ts": 1796090400017,
       "legs": {
         "spot": {
           "pair": "@142",
           "sz": 0.00212,
           "entry": 76634.68263750001,
-          "mark": 59343.5
+          "mark": 59593.5
         },
         "perp": {
           "sz": 0.00212,
@@ -32,8 +32,8 @@
         "agent:carry-1h",
         "carry"
       ],
-      "funding_income": 1.2389665240103311,
-      "theo_funding": 1.3199962398610114,
+      "funding_income": 1.2405463215103312,
+      "theo_funding": 1.3216268610493322,
       "fees": 0.10893043885706999,
       "target_sz": 0.00212,
       "resized": {
@@ -53,14 +53,14 @@
       "book": "carry",
       "opened": "2026-11-01T09:05:46Z",
       "opened_ts": 1793523946,
-      "last_funding_ts": 1796086800115,
+      "last_funding_ts": 1796090400017,
       "legs": {
         "spot": {
           "pair": "@151",
           "szd": 4,
           "sz": 0.059,
           "entry": 2100.8298052118644,
-          "mark": 1658.45
+          "mark": 1665.45
         },
         "perp": {
           "sz": 0.059,
@@ -75,8 +75,8 @@
       ],
       "target_sz": 0.059,
       "fees": 0.14249660724705,
-      "funding_income": 0.35742559716184685,
-      "theo_funding": 0.367571297406902,
+      "funding_income": 0.35865464091184684,
+      "theo_funding": 0.36878617533111246,
       "resized": {
         "t": "2026-11-20T16:06:34Z",
         "from": 0.0427,
