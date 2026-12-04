@@ -1,5 +1,5 @@
 {
-  "t": "2026-12-04T01:05:59Z",
+  "t": "2026-12-04T02:06:01Z",
   "agent": "shadow-01",
   "tf": "1d",
   "mode": "paper",
@@ -30,7 +30,7 @@
   "open_proposals": [],
   "throttle": {
     "multiplier": 1.0,
-    "drawdown_pct": 5.437899497691137,
+    "drawdown_pct": 5.537596875351516,
     "halt": false,
     "peak": 1000.0
   },
@@ -44,7 +44,7 @@
     "entered": 0
   },
   "summary": [
-    "BTC weekly Bearish · daily Bearish · data 66 min after the bar close",
+    "BTC weekly Bearish · daily Bearish · data 126 min after the bar close",
     "long-short book 2026-12-03: the day's book stands (decided 00:05 UTC); long ADA, DOGE, NEAR, SOL, SUI, TAO, VVV, XRP · short AVAX, BNB, CRV, LIT, TRUMP, XMR, ZRO, kPEPE; nothing pending",
     "evaluated 16 names · 0 triggers · 0 refused · 0 proposed · 0 entered · 16 open"
   ],
@@ -61,9 +61,9 @@
       "trigger": null,
       "why": "long leg, weight +6.2% of equity (decided 00:05 UTC)",
       "vol_m": null,
-      "funding_pct": 5.5282608,
+      "funding_pct": 10.950000000000001,
       "days": 200,
-      "mark": 0.14155
+      "mark": 0.1415
     },
     {
       "coin": "AVAX",
@@ -77,9 +77,9 @@
       "trigger": null,
       "why": "short leg, weight -6.2% of equity (decided 00:05 UTC)",
       "vol_m": null,
-      "funding_pct": 2.1653843999999998,
+      "funding_pct": 8.839277999999998,
       "days": 200,
-      "mark": 6.2839
+      "mark": 6.2186
     },
     {
       "coin": "BNB",
@@ -93,9 +93,9 @@
       "trigger": null,
       "why": "short leg, weight -6.2% of equity (decided 00:05 UTC)",
       "vol_m": null,
-      "funding_pct": 2.628876,
+      "funding_pct": 2.3361168,
       "days": 200,
-      "mark": 522.54
+      "mark": 517.6
     },
     {
       "coin": "CRV",
@@ -111,7 +111,7 @@
       "vol_m": null,
       "funding_pct": 10.950000000000001,
       "days": 200,
-      "mark": 0.16257
+      "mark": 0.16182
     },
     {
       "coin": "DOGE",
@@ -127,7 +127,7 @@
       "vol_m": null,
       "funding_pct": 10.950000000000001,
       "days": 200,
-      "mark": 0.057118
+      "mark": 0.056809
     },
     {
       "coin": "LIT",
@@ -143,7 +143,7 @@
       "vol_m": null,
       "funding_pct": 10.950000000000001,
       "days": 200,
-      "mark": 2.469212
+      "mark": 2.4707
     },
     {
       "coin": "NEAR",
@@ -159,7 +159,7 @@
       "vol_m": null,
       "funding_pct": 10.950000000000001,
       "days": 200,
-      "mark": 3.477
+      "mark": 3.4698
     },
     {
       "coin": "SOL",
@@ -175,7 +175,7 @@
       "vol_m": null,
       "funding_pct": 10.950000000000001,
       "days": 200,
-      "mark": 69.331
+      "mark": 68.598
     },
     {
       "coin": "SUI",
@@ -191,7 +191,7 @@
       "vol_m": null,
       "funding_pct": 10.950000000000001,
       "days": 200,
-      "mark": 0.65714
+      "mark": 0.65715
     },
     {
       "coin": "TAO",
@@ -207,7 +207,7 @@
       "vol_m": null,
       "funding_pct": 10.950000000000001,
       "days": 200,
-      "mark": 176.69
+      "mark": 175.91
     },
     {
       "coin": "TRUMP",
@@ -221,9 +221,9 @@
       "trigger": null,
       "why": "short leg, weight -6.2% of equity (decided 00:05 UTC)",
       "vol_m": null,
-      "funding_pct": 8.2827552,
+      "funding_pct": 10.950000000000001,
       "days": 200,
-      "mark": 0.81934
+      "mark": 0.8277
     },
     {
       "coin": "VVV",
@@ -239,7 +239,7 @@
       "vol_m": null,
       "funding_pct": 10.950000000000001,
       "days": 200,
-      "mark": 22.5505
+      "mark": 22.421
     },
     {
       "coin": "XMR",
@@ -255,7 +255,7 @@
       "vol_m": null,
       "funding_pct": 10.950000000000001,
       "days": 200,
-      "mark": 360.15
+      "mark": 355.51
     },
     {
       "coin": "XRP",
@@ -271,7 +271,7 @@
       "vol_m": null,
       "funding_pct": 10.950000000000001,
       "days": 200,
-      "mark": 0.86648
+      "mark": 0.855
     },
     {
       "coin": "ZRO",
@@ -287,7 +287,7 @@
       "vol_m": null,
       "funding_pct": 10.950000000000001,
       "days": 200,
-      "mark": 0.90457
+      "mark": 0.91195
     },
     {
       "coin": "kPEPE",
@@ -303,9 +303,9 @@
       "vol_m": null,
       "funding_pct": 10.950000000000001,
       "days": 200,
-      "mark": 0.003343
+      "mark": 0.003325
     }
   ],
-  "equity": 945.6208081124446,
-  "hours_local": "20:05 EST"
+  "equity": 944.6249838216772,
+  "hours_local": "21:06 EST"
 }
