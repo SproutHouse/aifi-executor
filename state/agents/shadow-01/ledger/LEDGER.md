@@ -1,6 +1,6 @@
 # Ledger
 
-_Rendered 2026-12-04T00:07:12.146443Z in paper mode from state/positions_paper.json and state/ledger/*.jsonl. Do not edit._
+_Rendered 2026-12-04T01:06:13.007637Z in paper mode from state/positions_paper.json and state/ledger/*.jsonl. Do not edit._
 
 ## Open positions
 
@@ -86,35 +86,6 @@ _Rendered 2026-12-04T00:07:12.146443Z in paper mode from state/positions_paper.j
 
 ## Last run
 
-- BTC weekly Bearish · daily Bearish · data 6 min after the bar close
-- long-short book 2026-12-03: 29 names ranked of 30 eligible (top 30 by Hyperliquid volume); long ADA, DOGE, NEAR, SOL, SUI, TAO, VVV, XRP · short AVAX, BNB, CRV, LIT, TRUMP, XMR, ZRO, kPEPE
-- long-short book: no second source for the price band, so it was not checked for 5 of 30 eligible names: FARTCOIN (no Binance FARTCOINUSDT pair); LIT (Binance LITUSDT not trading: last trade 355 h ago); VVV (no Binance VVVUSDT pair); XMR (Binance XMRUSDT not trading: last trade 355 h ago); kPEPE (no Binance kPEPEUSDT pair)
-- ADA: target +6% of pot, holding +6% → hold
-- BNB: target -6% of pot, holding -6% → hold
-- DOGE: target +6% of pot, holding +5% → hold
-- ENA: target +0% of pot, holding -7% → close
-- ENA [longshort]: closed on target weight zero at 0.10243 → +0.01 R
-- ETH: target +0% of pot, holding -6% → close
-- ETH [longshort]: closed on target weight zero at 1616.1 → +0.05 R
-- LINK: target +0% of pot, holding +6% → close
-- LINK [longshort]: closed on target weight zero at 8.6253 → -0.05 R
-- LIT: target -6% of pot, holding -6% → hold
-- NEAR: target +6% of pot, holding +7% → hold
-- SOL: target +6% of pot, holding +6% → hold
-- SUI: target +6% of pot, holding +6% → hold
-- TAO: target +6% of pot, holding +5% → hold
-- TRUMP: target -6% of pot, holding -6% → hold
-- VVV: target +6% of pot, holding +6% → hold
-- XMR: target -6% of pot, holding -5% → hold
-- ZEC: target +0% of pot, holding -9% → close
-- ZEC [longshort]: closed on target weight zero at 944.56 → -0.17 R
-- ZRO: target -6% of pot, holding -5% → hold
-- AVAX: target -6% of pot, holding -0% → open
-- AVAX: ENTERED AVAX short [longshort] · book tier S · stop 12.506 (100.0% away) · size 6.2% of pot at 3x · risk 6.25% of pot
-- CRV: target -6% of pot, holding -0% → open
-- CRV: ENTERED CRV short [longshort] · book tier S · stop 0.32502 (100.0% away) · size 6.2% of pot at 3x · risk 6.25% of pot
-- XRP: target +6% of pot, holding +0% → open
-- XRP: ENTERED XRP long [longshort] · book tier L · stop 0 (100.0% away) · size 6.2% of pot at 3x · risk 6.25% of pot
-- kPEPE: target -6% of pot, holding -0% → open
-- kPEPE: ENTERED kPEPE short [longshort] · book tier S · stop 0.0066547 (100.0% away) · size 6.2% of pot at 3x · risk 6.25% of pot
-- evaluated 20 names · 0 triggers · 0 refused · 0 proposed · 4 entered · 16 open
+- BTC weekly Bearish · daily Bearish · data 66 min after the bar close
+- long-short book 2026-12-03: the day's book stands (decided 00:05 UTC); long ADA, DOGE, NEAR, SOL, SUI, TAO, VVV, XRP · short AVAX, BNB, CRV, LIT, TRUMP, XMR, ZRO, kPEPE; nothing pending
+- evaluated 16 names · 0 triggers · 0 refused · 0 proposed · 0 entered · 16 open
