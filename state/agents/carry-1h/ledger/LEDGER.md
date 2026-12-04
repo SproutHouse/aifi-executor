@@ -1,22 +1,21 @@
 # Ledger
 
-_Rendered 2026-12-03T23:05:56.027149Z in paper mode from state/positions_paper.json and state/ledger/*.jsonl. Do not edit._
+_Rendered 2026-12-04T00:05:56.707392Z in paper mode from state/positions_paper.json and state/ledger/*.jsonl. Do not edit._
 
 ## Open positions
 
-| Book | Coin | Kind | Tier | Entry | Stop | Notional % eq | Lev | Opened |
-|---|---|---|---|---|---|---|---|---|
-| carry | BTC | carry | None | 76634.7 | — | 0.0% | —x | 2026-10-15T00:08 |
-| carry | ETH | carry | None | 2100.83 | — | 0.0% | —x | 2026-11-01T09:05 |
+None.
 
 ## Closed trades, summary
 
-- Trades 11 · win rate 36% · average -0.01 R · total -0.1 R · profit factor 0.07 · worst losing streak 2 · costs -0.00 R per trade
+- Trades 13 · win rate 38% · average -0.01 R · total -0.1 R · profit factor 0.11 · worst losing streak 2 · costs -0.00 R per trade
 
 ## Last 50 closed trades
 
 | Closed | Book | Coin | Kind | Tier | Entry | Exit | R | R vs benchmark | Reason | Hours |
 |---|---|---|---|---|---|---|---|---|---|---|
+| 2026-12-04T00:05 | carry | ETH | carry | C | 2100.83 | — | -0.00 | n/a | funding below exit | 783 |
+| 2026-12-04T00:05 | carry | BTC | carry | C | 76634.7 | — | +0.00 | n/a | funding below exit | 1200 |
 | 2026-11-01T15:05 | carry | PUMP | carry | C | 0.00428664 | — | -0.00 | n/a | left the basket | 85 |
 | 2026-11-01T15:05 | carry | HYPE | carry | C | 77.9595 | — | -0.00 | n/a | left the basket | 228 |
 | 2026-11-01T15:05 | carry | XPL | carry | C | 0.085169 | — | +0.00 | n/a | left the basket | 390 |
@@ -34,4 +33,8 @@ _Rendered 2026-12-03T23:05:56.027149Z in paper mode from state/positions_paper.j
 ## Last run
 
 - BTC weekly Bearish · daily Bearish · data 6 min after the bar close
-- evaluated 2 names · 0 triggers · 0 refused · 0 proposed · 0 entered · 2 open
+- BTC: carry EXITING · funding 4.7%/yr below exit
+- BTC: carry CLOSED · +0.09% of pot · capture 77%
+- ETH: carry EXITING · funding 5.5%/yr below exit
+- ETH: carry CLOSED · -0.02% of pot · capture 38%
+- evaluated 2 names · 0 triggers · 0 refused · 0 proposed · 0 entered · 0 open
