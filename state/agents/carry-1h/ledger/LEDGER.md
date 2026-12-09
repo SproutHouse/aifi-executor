@@ -1,6 +1,6 @@
 # Ledger
 
-_Rendered 2026-12-09T08:05:56.289634Z in paper mode from state/positions_paper.json and state/ledger/*.jsonl. Do not edit._
+_Rendered 2026-12-09T09:05:56.825482Z in paper mode from state/positions_paper.json and state/ledger/*.jsonl. Do not edit._
 
 ## Open positions
 
