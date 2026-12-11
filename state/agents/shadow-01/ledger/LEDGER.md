@@ -1,36 +1,44 @@
 # Ledger
 
-_Rendered 2026-12-10T02:06:11.315225Z in paper mode from state/positions_paper.json and state/ledger/*.jsonl. Do not edit._
+_Rendered 2026-12-11T00:07:15.936940Z in paper mode from state/positions_paper.json and state/ledger/*.jsonl. Do not edit._
 
 ## Open positions
 
 | Book | Coin | Kind | Tier | Entry | Stop | Notional % eq | Lev | Opened |
 |---|---|---|---|---|---|---|---|---|
-| longshort | DOGE | book | L | 0.0665953 | 0 | 5.7% | 3x | 2026-11-13T00:06 |
-| longshort | SUI | book | L | 0.772252 | 0 | 5.7% | 3x | 2026-11-13T00:06 |
-| longshort | TAO | book | L | 212.046 | 0 | 5.7% | 3x | 2026-11-13T00:06 |
-| longshort | ADA | book | L | 0.151198 | 0 | 4.6% | 3x | 2026-11-20T00:06 |
-| longshort | BNB | book | S | 554.623 | 1109.25 | 6.4% | 3x | 2026-11-27T00:06 |
-| longshort | LIT | book | S | 2.48276 | 4.96552 | 6.4% | 3x | 2026-11-27T00:06 |
-| longshort | NEAR | book | L | 3.06119 | 0 | 6.4% | 3x | 2026-11-27T00:06 |
-| longshort | SOL | book | L | 71.1606 | 0 | 6.4% | 3x | 2026-11-27T00:06 |
+| longshort | DOGE | book | L | 0.0586175 | 0 | 5.7% | 3x | 2026-11-13T00:06 |
+| longshort | BNB | book | S | 525.234 | 1050.47 | 6.4% | 3x | 2026-11-27T00:06 |
+| longshort | LIT | book | S | 2.34752 | 4.69505 | 6.4% | 3x | 2026-11-27T00:06 |
 | longshort | TRUMP | book | S | 0.862708 | 1.72542 | 6.4% | 3x | 2026-11-27T00:06 |
 | longshort | VVV | book | L | 26.3747 | 0 | 6.4% | 3x | 2026-11-27T00:06 |
-| longshort | XMR | book | S | 457.391 | 914.782 | 6.4% | 3x | 2026-11-27T00:06 |
-| longshort | ZRO | book | S | 1.13983 | 2.27966 | 6.4% | 3x | 2026-11-27T00:06 |
+| longshort | ZRO | book | S | 0.913315 | 1.82663 | 6.4% | 3x | 2026-11-27T00:06 |
 | longshort | AVAX | book | S | 6.25317 | 12.5063 | 6.2% | 3x | 2026-12-04T00:05 |
-| longshort | CRV | book | S | 0.162509 | 0.325017 | 6.2% | 3x | 2026-12-04T00:05 |
 | longshort | XRP | book | L | 0.851576 | 0 | 6.2% | 3x | 2026-12-04T00:05 |
-| longshort | kPEPE | book | S | 0.00332734 | 0.00665467 | 6.2% | 3x | 2026-12-04T00:05 |
+| longshort | AAVE | book | L | 89.965 | 0 | 6.9% | 3x | 2026-12-11T00:06 |
+| longshort | ENA | book | L | 0.0929915 | 0 | 6.9% | 3x | 2026-12-11T00:06 |
+| longshort | ETH | book | L | 1448.22 | 0 | 6.9% | 3x | 2026-12-11T00:06 |
+| longshort | LINK | book | S | 7.18001 | 14.36 | 6.9% | 3x | 2026-12-11T00:06 |
+| longshort | PUMP | book | L | 0.00238119 | 0 | 6.9% | 3x | 2026-12-11T00:06 |
+| longshort | XPL | book | S | 0.0235452 | 0.0470904 | 6.9% | 3x | 2026-12-11T00:06 |
+| longshort | ZEC | book | S | 748.156 | 1496.31 | 6.9% | 3x | 2026-12-11T00:06 |
+| longshort | kPEPE | book | L | 0.00364582 | 0 | 6.9% | 3x | 2026-12-11T00:06 |
 
 ## Closed trades, summary
 
-- Trades 54 · win rate 57% · average -0.02 R · total -1.1 R · profit factor 0.71 · worst losing streak 3 · costs 0.00 R per trade
+- Trades 62 · win rate 53% · average -0.03 R · total -1.8 R · profit factor 0.61 · worst losing streak 4 · costs 0.00 R per trade
 
 ## Last 50 closed trades
 
 | Closed | Book | Coin | Kind | Tier | Entry | Exit | R | R vs benchmark | Reason | Hours |
 |---|---|---|---|---|---|---|---|---|---|---|
+| 2026-12-11T00:06 | longshort | kPEPE | book | S | 0.00332734 | 0.00364582 | -0.11 | n/a | side flips | 168 |
+| 2026-12-11T00:06 | longshort | XMR | book | S | 457.391 | 343.392 | +0.25 | n/a | target weight zero | 336 |
+| 2026-12-11T00:06 | longshort | TAO | book | L | 212.046 | 144.428 | -0.32 | n/a | target weight zero | 672 |
+| 2026-12-11T00:06 | longshort | SUI | book | L | 0.772252 | 0.569895 | -0.26 | n/a | target weight zero | 672 |
+| 2026-12-11T00:06 | longshort | SOL | book | L | 71.1606 | 57.926 | -0.19 | n/a | target weight zero | 336 |
+| 2026-12-11T00:06 | longshort | NEAR | book | L | 3.06119 | 2.61659 | -0.15 | n/a | target weight zero | 336 |
+| 2026-12-11T00:06 | longshort | CRV | book | S | 0.162509 | 0.127754 | +0.21 | n/a | target weight zero | 168 |
+| 2026-12-11T00:06 | longshort | ADA | book | L | 0.151198 | 0.123938 | -0.18 | n/a | target weight zero | 504 |
 | 2026-12-04T00:05 | longshort | ZEC | book | S | 802.578 | 944.562 | -0.17 | n/a | target weight zero | 336 |
 | 2026-12-04T00:05 | longshort | LINK | book | L | 9.09328 | 8.62529 | -0.05 | n/a | target weight zero | 336 |
 | 2026-12-04T00:05 | longshort | ETH | book | S | 1691.15 | 1616.11 | +0.05 | n/a | target weight zero | 168 |
@@ -73,19 +81,57 @@ _Rendered 2026-12-10T02:06:11.315225Z in paper mode from state/positions_paper.j
 | 2026-11-06T00:05 | longshort | ADA | book | S | 0.186127 | 0.181691 | +0.02 | n/a | target weight zero | 166 |
 | 2026-11-06T00:05 | longshort | AAVE | book | S | 119.53 | 129.775 | -0.09 | n/a | target weight zero | 166 |
 | 2026-10-30T02:05 | longshort | WLD | book | S | 0.37938 | 0.371676 | +0.02 | n/a | target weight zero | 2 |
-| 2026-10-30T02:05 | longshort | SUI | book | S | 0.870375 | 0.850265 | +0.02 | n/a | target weight zero | 2 |
-| 2026-10-30T02:05 | longshort | MON | book | S | 0.0210984 | 0.0186213 | +0.12 | n/a | target weight zero | 170 |
-| 2026-10-30T01:05 | longshort | ENA | book | L | 0.173577 | 0.172684 | -0.01 | n/a | target weight zero | 1 |
-| 2026-10-30T00:05 | longshort | kPEPE | book | L | 0.0043962 | 0.00452374 | +0.03 | n/a | target weight zero | 168 |
-| 2026-10-30T00:05 | longshort | ZRO | book | L | 1.78419 | 1.52334 | -0.15 | n/a | side flips | 168 |
-| 2026-10-30T00:05 | longshort | XRP | book | S | 1.30825 | 1.23882 | +0.05 | n/a | target weight zero | 168 |
-| 2026-10-30T00:05 | longshort | XPL | book | S | 0.0755352 | 0.0737679 | +0.02 | n/a | target weight zero | 168 |
-| 2026-10-30T00:05 | longshort | WLD | book | L | 0.546303 | 0.37938 | -0.31 | n/a | side flips | 168 |
 
-## Refused signals: 3 recorded (state/ledger/refused.jsonl)
+## Refused signals: 4 recorded (state/ledger/refused.jsonl)
 
 ## Last run
 
-- BTC weekly Bearish · daily Bearish · data 126 min after the bar close
-- long-short book: between rebalances (next on 2026-12-10); 16 names held as they drift
-- evaluated 16 names · 0 triggers · 0 refused · 0 proposed · 0 entered · 16 open
+- BTC weekly Bearish · daily Bearish · data 6 min after the bar close
+- long-short book 2026-12-10: 28 names ranked of 29 eligible (top 30 by Hyperliquid volume); long AAVE, DOGE, ENA, ETH, PUMP, VVV, XRP, kPEPE · short AVAX, BNB, LINK, LIT, TRUMP, XPL, ZEC, ZRO
+- long-short book: refused at leg formation, so left out of that side's leg today: short TAO (funding -32%/yr against shorts beyond -30%)
+- long-short book: no second source for the price band, so it was not checked for 5 of 29 eligible names: FARTCOIN (no Binance FARTCOINUSDT pair); LIT (Binance LITUSDT not trading: last trade 523 h ago); VVV (no Binance VVVUSDT pair); XMR (Binance XMRUSDT not trading: last trade 523 h ago); kPEPE (no Binance kPEPEUSDT pair)
+- ADA: target +0% of pot, holding +5% → close
+- ADA [longshort]: closed on target weight zero at 0.12394 → -0.18 R
+- AVAX: target -7% of pot, holding -6% → hold
+- CRV: target +0% of pot, holding -5% → close
+- CRV [longshort]: closed on target weight zero at 0.12775 → +0.21 R
+- NEAR: target +0% of pot, holding +6% → close
+- NEAR [longshort]: closed on target weight zero at 2.6166 → -0.15 R
+- SOL: target +0% of pot, holding +5% → close
+- SOL [longshort]: closed on target weight zero at 57.926 → -0.19 R
+- SUI: target +0% of pot, holding +6% → close
+- SUI [longshort]: closed on target weight zero at 0.56989 → -0.26 R
+- TAO: target +0% of pot, holding +4% → close
+- TAO [longshort]: closed on target weight zero at 144.43 → -0.32 R
+- TRUMP: target -7% of pot, holding -6% → hold
+- VVV: target +7% of pot, holding +6% → hold
+- XMR: target +0% of pot, holding -5% → close
+- XMR [longshort]: closed on target weight zero at 343.39 → +0.25 R
+- XRP: target +7% of pot, holding +6% → hold
+- kPEPE: target +7% of pot, holding -7% → close
+- kPEPE [longshort]: closed on side flips at 0.0036458 → -0.11 R
+- AAVE: target +7% of pot, holding +0% → open
+- AAVE: ENTERED AAVE long [longshort] · book tier L · stop 0 (100.0% away) · size 6.9% of pot at 3x · risk 6.95% of pot
+- BNB: target -7% of pot, holding -5% → increase
+- BNB: resized to 7% of pot, stop 1050.5
+- DOGE: target +7% of pot, holding +4% → increase
+- DOGE: resized to 7% of pot, stop 0
+- ENA: target +7% of pot, holding +0% → open
+- ENA: ENTERED ENA long [longshort] · book tier L · stop 0 (100.0% away) · size 6.9% of pot at 3x · risk 6.95% of pot
+- ETH: target +7% of pot, holding +0% → open
+- ETH: ENTERED ETH long [longshort] · book tier L · stop 0 (100.0% away) · size 6.9% of pot at 3x · risk 6.95% of pot
+- LINK: target -7% of pot, holding -0% → open
+- LINK: ENTERED LINK short [longshort] · book tier S · stop 14.36 (100.0% away) · size 6.9% of pot at 3x · risk 6.95% of pot
+- LIT: target -7% of pot, holding -5% → increase
+- LIT: resized to 7% of pot, stop 4.695
+- PUMP: target +7% of pot, holding +0% → open
+- PUMP: ENTERED PUMP long [longshort] · book tier L · stop 0 (100.0% away) · size 6.9% of pot at 3x · risk 6.95% of pot
+- XPL: target -7% of pot, holding -0% → open
+- XPL: ENTERED XPL short [longshort] · book tier S · stop 0.04709 (100.0% away) · size 6.9% of pot at 3x · risk 6.95% of pot
+- ZEC: target -7% of pot, holding -0% → open
+- ZEC: ENTERED ZEC short [longshort] · book tier S · stop 1496.3 (100.0% away) · size 6.9% of pot at 3x · risk 6.95% of pot
+- ZRO: target -7% of pot, holding -4% → increase
+- ZRO: resized to 7% of pot, stop 1.8266
+- kPEPE: target +7% of pot, holding +0% → open
+- kPEPE: ENTERED kPEPE long [longshort] · book tier L · stop 0 (100.0% away) · size 6.9% of pot at 3x · risk 6.95% of pot
+- evaluated 23 names · 0 triggers · 1 refused · 0 proposed · 8 entered · 16 open
