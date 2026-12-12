@@ -1,5 +1,5 @@
 {
-  "t": "2026-12-11T00:05:53Z",
+  "t": "2026-12-12T00:05:54Z",
   "agent": "trend-1d",
   "tf": "1d",
   "mode": "paper",
@@ -41,13 +41,13 @@
       "h4": null,
       "range": null,
       "line": null,
-      "close": 46890.0,
+      "close": 46948.0,
       "trigger": null,
-      "why": "close 46890 at or below its 50-day average 66420",
+      "why": "close 46948 at or below its 50-day average 65731",
       "vol_m": null,
-      "funding_pct": 9.8958216,
+      "funding_pct": 10.950000000000001,
       "days": 1500,
-      "mark": 46889.0
+      "mark": 47235.0
     },
     {
       "coin": "ETH",
@@ -57,13 +57,13 @@
       "h4": null,
       "range": null,
       "line": null,
-      "close": 1448.3,
+      "close": 1449.2,
       "trigger": null,
-      "why": "close 1448.3 at or below its 50-day average 1912.7",
+      "why": "close 1449.2 at or below its 50-day average 1893.9",
       "vol_m": null,
       "funding_pct": 10.950000000000001,
       "days": 1500,
-      "mark": 1447.79
+      "mark": 1453.6
     }
   ],
   "equity": 947.3100793064124,

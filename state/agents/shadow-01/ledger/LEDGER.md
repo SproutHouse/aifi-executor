@@ -1,6 +1,6 @@
 # Ledger
 
-_Rendered 2026-12-11T00:07:15.936940Z in paper mode from state/positions_paper.json and state/ledger/*.jsonl. Do not edit._
+_Rendered 2026-12-12T00:06:14.966209Z in paper mode from state/positions_paper.json and state/ledger/*.jsonl. Do not edit._
 
 ## Open positions
 
@@ -87,51 +87,5 @@ _Rendered 2026-12-11T00:07:15.936940Z in paper mode from state/positions_paper.j
 ## Last run
 
 - BTC weekly Bearish · daily Bearish · data 6 min after the bar close
-- long-short book 2026-12-10: 28 names ranked of 29 eligible (top 30 by Hyperliquid volume); long AAVE, DOGE, ENA, ETH, PUMP, VVV, XRP, kPEPE · short AVAX, BNB, LINK, LIT, TRUMP, XPL, ZEC, ZRO
-- long-short book: refused at leg formation, so left out of that side's leg today: short TAO (funding -32%/yr against shorts beyond -30%)
-- long-short book: no second source for the price band, so it was not checked for 5 of 29 eligible names: FARTCOIN (no Binance FARTCOINUSDT pair); LIT (Binance LITUSDT not trading: last trade 523 h ago); VVV (no Binance VVVUSDT pair); XMR (Binance XMRUSDT not trading: last trade 523 h ago); kPEPE (no Binance kPEPEUSDT pair)
-- ADA: target +0% of pot, holding +5% → close
-- ADA [longshort]: closed on target weight zero at 0.12394 → -0.18 R
-- AVAX: target -7% of pot, holding -6% → hold
-- CRV: target +0% of pot, holding -5% → close
-- CRV [longshort]: closed on target weight zero at 0.12775 → +0.21 R
-- NEAR: target +0% of pot, holding +6% → close
-- NEAR [longshort]: closed on target weight zero at 2.6166 → -0.15 R
-- SOL: target +0% of pot, holding +5% → close
-- SOL [longshort]: closed on target weight zero at 57.926 → -0.19 R
-- SUI: target +0% of pot, holding +6% → close
-- SUI [longshort]: closed on target weight zero at 0.56989 → -0.26 R
-- TAO: target +0% of pot, holding +4% → close
-- TAO [longshort]: closed on target weight zero at 144.43 → -0.32 R
-- TRUMP: target -7% of pot, holding -6% → hold
-- VVV: target +7% of pot, holding +6% → hold
-- XMR: target +0% of pot, holding -5% → close
-- XMR [longshort]: closed on target weight zero at 343.39 → +0.25 R
-- XRP: target +7% of pot, holding +6% → hold
-- kPEPE: target +7% of pot, holding -7% → close
-- kPEPE [longshort]: closed on side flips at 0.0036458 → -0.11 R
-- AAVE: target +7% of pot, holding +0% → open
-- AAVE: ENTERED AAVE long [longshort] · book tier L · stop 0 (100.0% away) · size 6.9% of pot at 3x · risk 6.95% of pot
-- BNB: target -7% of pot, holding -5% → increase
-- BNB: resized to 7% of pot, stop 1050.5
-- DOGE: target +7% of pot, holding +4% → increase
-- DOGE: resized to 7% of pot, stop 0
-- ENA: target +7% of pot, holding +0% → open
-- ENA: ENTERED ENA long [longshort] · book tier L · stop 0 (100.0% away) · size 6.9% of pot at 3x · risk 6.95% of pot
-- ETH: target +7% of pot, holding +0% → open
-- ETH: ENTERED ETH long [longshort] · book tier L · stop 0 (100.0% away) · size 6.9% of pot at 3x · risk 6.95% of pot
-- LINK: target -7% of pot, holding -0% → open
-- LINK: ENTERED LINK short [longshort] · book tier S · stop 14.36 (100.0% away) · size 6.9% of pot at 3x · risk 6.95% of pot
-- LIT: target -7% of pot, holding -5% → increase
-- LIT: resized to 7% of pot, stop 4.695
-- PUMP: target +7% of pot, holding +0% → open
-- PUMP: ENTERED PUMP long [longshort] · book tier L · stop 0 (100.0% away) · size 6.9% of pot at 3x · risk 6.95% of pot
-- XPL: target -7% of pot, holding -0% → open
-- XPL: ENTERED XPL short [longshort] · book tier S · stop 0.04709 (100.0% away) · size 6.9% of pot at 3x · risk 6.95% of pot
-- ZEC: target -7% of pot, holding -0% → open
-- ZEC: ENTERED ZEC short [longshort] · book tier S · stop 1496.3 (100.0% away) · size 6.9% of pot at 3x · risk 6.95% of pot
-- ZRO: target -7% of pot, holding -4% → increase
-- ZRO: resized to 7% of pot, stop 1.8266
-- kPEPE: target +7% of pot, holding +0% → open
-- kPEPE: ENTERED kPEPE long [longshort] · book tier L · stop 0 (100.0% away) · size 6.9% of pot at 3x · risk 6.95% of pot
-- evaluated 23 names · 0 triggers · 1 refused · 0 proposed · 8 entered · 16 open
+- long-short book: between rebalances (next on 2026-12-17); 16 names held as they drift
+- evaluated 16 names · 0 triggers · 0 refused · 0 proposed · 0 entered · 16 open
