@@ -1,5 +1,5 @@
 {
-  "t": "2026-12-14T01:06:08Z",
+  "t": "2026-12-14T02:06:31Z",
   "agent": "carry-1h",
   "tf": "1h",
   "mode": "paper",
@@ -27,7 +27,7 @@
     "entered": 0
   },
   "summary": [
-    "BTC weekly Bearish · daily Bearish · data 6 min after the bar close",
+    "BTC weekly Bearish · daily Bearish · data 7 min after the bar close",
     "evaluated 2 names · 0 triggers · 0 refused · 0 proposed · 0 entered · 0 open"
   ],
   "readings": [
@@ -42,10 +42,10 @@
       "close": null,
       "trigger": null,
       "why": "funding 7.5%/yr (281h mean)",
-      "vol_m": 19.308252893400002,
-      "funding_pct": 7.535723598576513,
+      "vol_m": 20.326427427229998,
+      "funding_pct": 7.487976298932384,
       "days": null,
-      "mark": 47682.0
+      "mark": 47195.2
     },
     {
       "coin": "ETH",
@@ -58,12 +58,12 @@
       "close": null,
       "trigger": null,
       "why": "funding 6.3%/yr (281h mean)",
-      "vol_m": 6.009472343309999,
-      "funding_pct": 6.328396394306049,
+      "vol_m": 6.164182018999999,
+      "funding_pct": 6.289012244839857,
       "days": null,
-      "mark": 1475.2
+      "mark": 1459.4
     }
   ],
   "equity": 981.3544144240756,
-  "hours_local": "20:06 EST"
+  "hours_local": "21:06 EST"
 }
