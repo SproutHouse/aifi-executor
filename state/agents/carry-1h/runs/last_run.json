@@ -1,5 +1,5 @@
 {
-  "t": "2026-12-15T18:05:53Z",
+  "t": "2026-12-15T19:05:53Z",
   "agent": "carry-1h",
   "tf": "1h",
   "mode": "paper",
@@ -42,10 +42,10 @@
       "close": null,
       "trigger": null,
       "why": "funding 7.3%/yr (281h mean)",
-      "vol_m": 55.70127056882001,
+      "vol_m": 57.00539222325,
       "funding_pct": 7.334076503914591,
       "days": null,
-      "mark": 45314.0
+      "mark": 45386.0
     },
     {
       "coin": "ETH",
@@ -58,12 +58,12 @@
       "close": null,
       "trigger": null,
       "why": "funding 5.8%/yr (281h mean)",
-      "vol_m": 11.411444064790008,
+      "vol_m": 11.403816264240007,
       "funding_pct": 5.812765024911033,
       "days": null,
-      "mark": 1402.4
+      "mark": 1404.3
     }
   ],
   "equity": 981.3544144240756,
-  "hours_local": "13:05 EST"
+  "hours_local": "14:05 EST"
 }
