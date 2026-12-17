@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T01:06:08.989522Z",
+  "updated": "2026-12-17T02:06:09.301991Z",
   "mode": "paper",
   "positions": {
     "DOGE": {
@@ -17,11 +17,11 @@
       "leverage": 3,
       "notional_pct_equity": 5.72945724319041,
       "entry_fee": 0.03665034933712956,
-      "funding_paid": -0.08822399686544379,
+      "funding_paid": -0.08868240899620058,
       "opened": "2026-11-13T00:06:05Z",
       "opened_ts": 1794528365,
       "last_bar_t": 1797379200,
-      "last_funding_ts": 1797469200,
+      "last_funding_ts": 1797472800,
       "context": {
         "funding_annual_pct": -0.3014316
       },
@@ -38,8 +38,8 @@
       "book": "longshort",
       "benchmark": null,
       "bench_entry": null,
-      "mark": 0.044468,
-      "upnl_pct": -24.138739112029572
+      "mark": 0.044633,
+      "upnl_pct": -23.857253368427102
     },
     "BNB": {
       "coin": "BNB",
@@ -56,11 +56,11 @@
       "leverage": 3,
       "notional_pct_equity": 6.439639347346093,
       "entry_fee": 0.03498408262051614,
-      "funding_paid": -0.1122340369774589,
+      "funding_paid": -0.11383796200669538,
       "opened": "2026-11-27T00:06:04Z",
       "opened_ts": 1795737964,
       "last_bar_t": 1797379200,
-      "last_funding_ts": 1797469200,
+      "last_funding_ts": 1797472800,
       "context": {
         "funding_annual_pct": 10.950000000000001
       },
@@ -77,8 +77,8 @@
       "book": "longshort",
       "benchmark": null,
       "bench_entry": null,
-      "mark": 433.69,
-      "upnl_pct": 21.10819160022015
+      "mark": 433.45,
+      "upnl_pct": 21.175248852461582
     },
     "LIT": {
       "coin": "LIT",
@@ -95,11 +95,11 @@
       "leverage": 3,
       "notional_pct_equity": 6.439639347346093,
       "entry_fee": 0.035073885621122174,
-      "funding_paid": 0.11395875171110043,
+      "funding_paid": 0.1188519174658413,
       "opened": "2026-11-27T00:06:04Z",
       "opened_ts": 1795737964,
       "last_bar_t": 1797379200,
-      "last_funding_ts": 1797469200,
+      "last_funding_ts": 1797472800,
       "context": {
         "funding_annual_pct": 10.950000000000001
       },
@@ -116,8 +116,8 @@
       "book": "longshort",
       "benchmark": null,
       "bench_entry": null,
-      "mark": 2.353,
-      "upnl_pct": -0.23277826903667087
+      "mark": 2.3837,
+      "upnl_pct": -1.5176940332438105
     },
     "TRUMP": {
       "coin": "TRUMP",
@@ -134,11 +134,11 @@
       "leverage": 3,
       "notional_pct_equity": 6.439639347346093,
       "entry_fee": 0.027451792881732193,
-      "funding_paid": 1.5821786329401484,
+      "funding_paid": 1.5828867243047493,
       "opened": "2026-11-27T00:06:04Z",
       "opened_ts": 1795737964,
       "last_bar_t": 1797379200,
-      "last_funding_ts": 1797469200,
+      "last_funding_ts": 1797472800,
       "context": {
         "funding_annual_pct": -14.1558972
       },
@@ -155,8 +155,8 @@
       "book": "longshort",
       "benchmark": null,
       "bench_entry": null,
-      "mark": 0.7858,
-      "upnl_pct": 9.787277933316375
+      "mark": 0.7925,
+      "upnl_pct": 8.859107886435336
     },
     "VVV": {
       "coin": "VVV",
@@ -173,11 +173,11 @@
       "leverage": 3,
       "notional_pct_equity": 6.439639347346093,
       "entry_fee": 0.027451792881732193,
-      "funding_paid": 0.4173428850269398,
+      "funding_paid": 0.4188031241357474,
       "opened": "2026-11-27T00:06:04Z",
       "opened_ts": 1795737964,
       "last_bar_t": 1797379200,
-      "last_funding_ts": 1797469200,
+      "last_funding_ts": 1797472800,
       "context": {
         "funding_annual_pct": 10.950000000000001
       },
@@ -194,8 +194,8 @@
       "book": "longshort",
       "benchmark": null,
       "bench_entry": null,
-      "mark": 25.264,
-      "upnl_pct": -4.211162821373682
+      "mark": 25.253,
+      "upnl_pct": -4.252869487339672
     },
     "ZRO": {
       "coin": "ZRO",
@@ -212,11 +212,11 @@
       "leverage": 3,
       "notional_pct_equity": 6.439639347346093,
       "entry_fee": 0.041071056168184315,
-      "funding_paid": -0.26289660995147235,
+      "funding_paid": -0.2645487045838631,
       "opened": "2026-11-27T00:06:04Z",
       "opened_ts": 1795737964,
       "last_bar_t": 1797379200,
-      "last_funding_ts": 1797469200,
+      "last_funding_ts": 1797472800,
       "context": {
         "funding_annual_pct": 10.950000000000001
       },
@@ -233,8 +233,8 @@
       "book": "longshort",
       "benchmark": null,
       "bench_entry": null,
-      "mark": 0.65297,
-      "upnl_pct": 39.8708366582577
+      "mark": 0.66129,
+      "upnl_pct": 38.111055985637954
     },
     "AVAX": {
       "coin": "AVAX",
@@ -251,11 +251,11 @@
       "leverage": 3,
       "notional_pct_equity": 6.249537881914099,
       "entry_fee": 0.02654924262987133,
-      "funding_paid": 0.1524890204237239,
+      "funding_paid": 0.15112392576561479,
       "opened": "2026-12-04T00:05:57Z",
       "opened_ts": 1796342757,
       "last_bar_t": 1797379200,
-      "last_funding_ts": 1797469200,
+      "last_funding_ts": 1797472800,
       "context": {
         "funding_annual_pct": 6.90507
       },
@@ -272,8 +272,8 @@
       "book": "longshort",
       "benchmark": null,
       "bench_entry": null,
-      "mark": 5.7632,
-      "upnl_pct": 8.50173254441977
+      "mark": 5.7874,
+      "upnl_pct": 8.048032795383087
     },
     "XRP": {
       "coin": "XRP",
@@ -290,11 +290,11 @@
       "leverage": 3,
       "notional_pct_equity": 6.249537881914099,
       "entry_fee": 0.02654924262987133,
-      "funding_paid": -0.11677020938028194,
+      "funding_paid": -0.11548785117876849,
       "opened": "2026-12-04T00:05:57Z",
       "opened_ts": 1796342757,
       "last_bar_t": 1797379200,
-      "last_funding_ts": 1797469200,
+      "last_funding_ts": 1797472800,
       "context": {
         "funding_annual_pct": 10.950000000000001
       },
@@ -311,8 +311,8 @@
       "book": "longshort",
       "benchmark": null,
       "bench_entry": null,
-      "mark": 0.73848,
-      "upnl_pct": -13.280744342626305
+      "mark": 0.740377,
+      "upnl_pct": -13.057980790489443
     },
     "AAVE": {
       "coin": "AAVE",
@@ -329,11 +329,11 @@
       "leverage": 3,
       "notional_pct_equity": 6.947782254608331,
       "entry_fee": 0.029332462949970776,
-      "funding_paid": -0.18773194797676374,
+      "funding_paid": -0.19000405559911035,
       "opened": "2026-12-11T00:06:00Z",
       "opened_ts": 1796947560,
       "last_bar_t": 1797379200,
-      "last_funding_ts": 1797469200,
+      "last_funding_ts": 1797472800,
       "context": {
         "funding_annual_pct": -3.3881927999999992
       },
@@ -350,8 +350,8 @@
       "book": "longshort",
       "benchmark": null,
       "bench_entry": null,
-      "mark": 88.05,
-      "upnl_pct": -2.128562053492822
+      "mark": 89.498,
+      "upnl_pct": -0.519046526558764
     },
     "ENA": {
       "coin": "ENA",
@@ -368,11 +368,11 @@
       "leverage": 3,
       "notional_pct_equity": 6.947782254608331,
       "entry_fee": 0.029332462949970776,
-      "funding_paid": 0.06602204970498038,
+      "funding_paid": 0.0678576872528865,
       "opened": "2026-12-11T00:06:00Z",
       "opened_ts": 1796947560,
       "last_bar_t": 1797379200,
-      "last_funding_ts": 1797469200,
+      "last_funding_ts": 1797472800,
       "context": {
         "funding_annual_pct": -36.9749964
       },
@@ -389,8 +389,8 @@
       "book": "longshort",
       "benchmark": null,
       "bench_entry": null,
-      "mark": 0.10255,
-      "upnl_pct": 10.278929070619892
+      "mark": 0.10475,
+      "upnl_pct": 12.644737397829676
     },
     "ETH": {
       "coin": "ETH",
@@ -407,11 +407,11 @@
       "leverage": 3,
       "notional_pct_equity": 6.947782254608331,
       "entry_fee": 0.029332462949970776,
-      "funding_paid": 0.07361818663871159,
+      "funding_paid": 0.07518103769986201,
       "opened": "2026-12-11T00:06:00Z",
       "opened_ts": 1796947560,
       "last_bar_t": 1797379200,
-      "last_funding_ts": 1797469200,
+      "last_funding_ts": 1797472800,
       "context": {
         "funding_annual_pct": 10.950000000000001
       },
@@ -428,8 +428,8 @@
       "book": "longshort",
       "benchmark": null,
       "bench_entry": null,
-      "mark": 1379.9,
-      "upnl_pct": -4.717762017091609
+      "mark": 1388.92,
+      "upnl_pct": -4.0949300824544395
     },
     "LINK": {
       "coin": "LINK",
@@ -446,11 +446,11 @@
       "leverage": 3,
       "notional_pct_equity": 6.947782254608331,
       "entry_fee": 0.029332462949970776,
-      "funding_paid": -0.08843570233684701,
+      "funding_paid": -0.09003680269437886,
       "opened": "2026-12-11T00:06:00Z",
       "opened_ts": 1796947560,
       "last_bar_t": 1797379200,
-      "last_funding_ts": 1797469200,
+      "last_funding_ts": 1797472800,
       "context": {
         "funding_annual_pct": 10.950000000000001
       },
@@ -467,8 +467,8 @@
       "book": "longshort",
       "benchmark": null,
       "bench_entry": null,
-      "mark": 7.0069,
-      "upnl_pct": 2.4705390400890703
+      "mark": 7.05452,
+      "upnl_pct": 1.7788339957927723
     },
     "PUMP": {
       "coin": "PUMP",
@@ -485,11 +485,11 @@
       "leverage": 3,
       "notional_pct_equity": 6.947782254608331,
       "entry_fee": 0.029332462949970776,
-      "funding_paid": 0.12855801931000058,
+      "funding_paid": 0.130257959208579,
       "opened": "2026-12-11T00:06:00Z",
       "opened_ts": 1796947560,
       "last_bar_t": 1797379200,
-      "last_funding_ts": 1797469200,
+      "last_funding_ts": 1797472800,
       "context": {
         "funding_annual_pct": 10.950000000000001
       },
@@ -506,8 +506,8 @@
       "book": "longshort",
       "benchmark": null,
       "bench_entry": null,
-      "mark": 0.002438,
-      "upnl_pct": 2.385781898966477
+      "mark": 0.002484,
+      "upnl_pct": 4.317589104607356
     },
     "XPL": {
       "coin": "XPL",
@@ -524,11 +524,11 @@
       "leverage": 3,
       "notional_pct_equity": 6.947782254608331,
       "entry_fee": 0.029332462949970776,
-      "funding_paid": -0.04014735226295213,
+      "funding_paid": -0.041771035298232215,
       "opened": "2026-12-11T00:06:00Z",
       "opened_ts": 1796947560,
       "last_bar_t": 1797379200,
-      "last_funding_ts": 1797469200,
+      "last_funding_ts": 1797472800,
       "context": {
         "funding_annual_pct": 7.667102399999999
       },
@@ -545,8 +545,8 @@
       "book": "longshort",
       "benchmark": null,
       "bench_entry": null,
-      "mark": 0.02319,
-      "upnl_pct": 1.5317874083656813
+      "mark": 0.02346,
+      "upnl_pct": 0.3632630008525206
     },
     "ZEC": {
       "coin": "ZEC",
@@ -563,11 +563,11 @@
       "leverage": 3,
       "notional_pct_equity": 6.947782254608331,
       "entry_fee": 0.029332462949970776,
-      "funding_paid": -0.07632859415464419,
+      "funding_paid": -0.0777555531830204,
       "opened": "2026-12-11T00:06:00Z",
       "opened_ts": 1796947560,
       "last_bar_t": 1797379200,
-      "last_funding_ts": 1797469200,
+      "last_funding_ts": 1797472800,
       "context": {
         "funding_annual_pct": 0.6936168
       },
@@ -584,8 +584,8 @@
       "book": "longshort",
       "benchmark": null,
       "bench_entry": null,
-      "mark": 653.8739,
-      "upnl_pct": 14.41896289177469
+      "mark": 655.13,
+      "upnl_pct": 14.19958405202022
     },
     "kPEPE": {
       "coin": "kPEPE",
@@ -602,11 +602,11 @@
       "leverage": 3,
       "notional_pct_equity": 6.947782254608331,
       "entry_fee": 0.029332462949970776,
-      "funding_paid": -0.11156050943730099,
+      "funding_paid": -0.1098879392649108,
       "opened": "2026-12-11T00:06:00Z",
       "opened_ts": 1796947560,
       "last_bar_t": 1797379200,
-      "last_funding_ts": 1797469200,
+      "last_funding_ts": 1797472800,
       "context": {
         "funding_annual_pct": -11.7799224
       },
@@ -623,8 +623,8 @@
       "book": "longshort",
       "benchmark": null,
       "bench_entry": null,
-      "mark": 0.003708,
-      "upnl_pct": 1.7054590158268823
+      "mark": 0.003742,
+      "upnl_pct": 2.638033343372226
     }
   }
 }
