@@ -1,5 +1,5 @@
 {
-  "t": "2026-12-17T00:05:58Z",
+  "t": "2026-12-17T01:05:56Z",
   "agent": "shadow-01",
   "tf": "1d",
   "mode": "paper",
@@ -30,7 +30,7 @@
   "open_proposals": [],
   "throttle": {
     "multiplier": 1.0,
-    "drawdown_pct": 6.909262980975109,
+    "drawdown_pct": 6.538254001061933,
     "halt": false,
     "peak": 1000.0
   },
@@ -44,7 +44,7 @@
     "entered": 0
   },
   "summary": [
-    "BTC weekly Bearish · daily Bearish · data 6 min after the bar close",
+    "BTC weekly Bearish · daily Bearish · data 66 min after the bar close",
     "long-short book: between rebalances (next on 2026-12-17); 16 names held as they drift",
     "evaluated 16 names · 0 triggers · 0 refused · 0 proposed · 0 entered · 16 open"
   ],
@@ -61,9 +61,9 @@
       "trigger": null,
       "why": "long leg, held between rebalances",
       "vol_m": null,
-      "funding_pct": -3.9619728,
+      "funding_pct": 2.5003667999999997,
       "days": 200,
-      "mark": 0.044046
+      "mark": 0.044468
     },
     {
       "coin": "BNB",
@@ -79,7 +79,7 @@
       "vol_m": null,
       "funding_pct": 10.950000000000001,
       "days": 200,
-      "mark": 429.91
+      "mark": 433.69
     },
     {
       "coin": "LIT",
@@ -93,9 +93,9 @@
       "trigger": null,
       "why": "short leg, held between rebalances",
       "vol_m": null,
-      "funding_pct": -39.2158044,
+      "funding_pct": -24.128106000000002,
       "days": 200,
-      "mark": 2.316229
+      "mark": 2.353
     },
     {
       "coin": "TRUMP",
@@ -109,9 +109,9 @@
       "trigger": null,
       "why": "short leg, held between rebalances",
       "vol_m": null,
-      "funding_pct": 6.3275232,
+      "funding_pct": 10.950000000000001,
       "days": 200,
-      "mark": 0.79089
+      "mark": 0.7858
     },
     {
       "coin": "VVV",
@@ -127,7 +127,7 @@
       "vol_m": null,
       "funding_pct": 10.950000000000001,
       "days": 200,
-      "mark": 24.781
+      "mark": 25.264
     },
     {
       "coin": "ZRO",
@@ -143,7 +143,7 @@
       "vol_m": null,
       "funding_pct": 10.950000000000001,
       "days": 200,
-      "mark": 0.656
+      "mark": 0.65297
     },
     {
       "coin": "AVAX",
@@ -159,7 +159,7 @@
       "vol_m": null,
       "funding_pct": 10.950000000000001,
       "days": 200,
-      "mark": 5.6907
+      "mark": 5.7632
     },
     {
       "coin": "XRP",
@@ -173,9 +173,9 @@
       "trigger": null,
       "why": "long leg, held between rebalances",
       "vol_m": null,
-      "funding_pct": 9.5823012,
+      "funding_pct": 10.950000000000001,
       "days": 200,
-      "mark": 0.73209
+      "mark": 0.73848
     },
     {
       "coin": "AAVE",
@@ -189,9 +189,9 @@
       "trigger": null,
       "why": "long leg, held between rebalances",
       "vol_m": null,
-      "funding_pct": -4.8190512,
+      "funding_pct": -2.8455107999999996,
       "days": 200,
-      "mark": 86.479
+      "mark": 88.05
     },
     {
       "coin": "ENA",
@@ -207,7 +207,7 @@
       "vol_m": null,
       "funding_pct": 10.950000000000001,
       "days": 200,
-      "mark": 0.10252
+      "mark": 0.10255
     },
     {
       "coin": "ETH",
@@ -223,7 +223,7 @@
       "vol_m": null,
       "funding_pct": 10.950000000000001,
       "days": 200,
-      "mark": 1358.81
+      "mark": 1379.9
     },
     {
       "coin": "LINK",
@@ -239,7 +239,7 @@
       "vol_m": null,
       "funding_pct": 10.950000000000001,
       "days": 200,
-      "mark": 6.96
+      "mark": 7.0069
     },
     {
       "coin": "PUMP",
@@ -255,7 +255,7 @@
       "vol_m": null,
       "funding_pct": 10.950000000000001,
       "days": 200,
-      "mark": 0.002421
+      "mark": 0.002438
     },
     {
       "coin": "XPL",
@@ -271,7 +271,7 @@
       "vol_m": null,
       "funding_pct": 10.950000000000001,
       "days": 200,
-      "mark": 0.023135
+      "mark": 0.02319
     },
     {
       "coin": "ZEC",
@@ -287,7 +287,7 @@
       "vol_m": null,
       "funding_pct": 10.950000000000001,
       "days": 200,
-      "mark": 654.45
+      "mark": 653.8739
     },
     {
       "coin": "kPEPE",
@@ -303,9 +303,9 @@
       "vol_m": null,
       "funding_pct": 10.950000000000001,
       "days": 200,
-      "mark": 0.003632
+      "mark": 0.003708
     }
   ],
-  "equity": 930.8680862558875,
-  "hours_local": "19:05 EST"
+  "equity": 934.615134632217,
+  "hours_local": "20:05 EST"
 }
