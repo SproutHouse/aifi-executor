@@ -1,6 +1,6 @@
 # Ledger
 
-_Rendered 2026-12-18T00:07:11.194571Z in paper mode from state/positions_paper.json and state/ledger/*.jsonl. Do not edit._
+_Rendered 2026-12-18T01:06:09.101102Z in paper mode from state/positions_paper.json and state/ledger/*.jsonl. Do not edit._
 
 ## Open positions
 
@@ -86,47 +86,6 @@ _Rendered 2026-12-18T00:07:11.194571Z in paper mode from state/positions_paper.j
 
 ## Last run
 
-- BTC weekly Bearish · daily Bearish · data 6 min after the bar close
-- long-short book 2026-12-17: 29 names ranked of 30 eligible (top 30 by Hyperliquid volume); long AAVE, ENA, ETH, FARTCOIN, LTC, PUMP, TAO, kPEPE · short BNB, LINK, MON, NEAR, TRUMP, WLFI, XPL, ZRO
-- long-short book: refused at leg formation, so left out of that side's leg today: short STRK (funding -61%/yr against shorts beyond -30%)
-- long-short book: no second source for the price band, so it was not checked for 5 of 30 eligible names: FARTCOIN (no Binance FARTCOINUSDT pair); LIT (Binance LITUSDT not trading: last trade 58 h ago); VVV (no Binance VVVUSDT pair); XMR (Binance XMRUSDT not trading: last trade 58 h ago); kPEPE (no Binance kPEPEUSDT pair)
-- AAVE: target +6% of pot, holding +7% → hold
-- AVAX: target +0% of pot, holding -6% → close
-- AVAX [longshort]: closed on target weight zero at 5.9513 → +0.05 R
-- BNB: target -6% of pot, holding -7% → hold
-- DOGE: target +0% of pot, holding +7% → close
-- DOGE [longshort]: closed on target weight zero at 0.045915 → -0.22 R
-- ENA: target +6% of pot, holding +9% → decrease
-- ENA: resized to 6% of pot, stop 0
-- ETH: target +6% of pot, holding +7% → hold
-- LINK: target -6% of pot, holding -7% → decrease
-- LINK: resized to 6% of pot, stop 14.36
-- LIT: target +0% of pot, holding -9% → close
-- LIT [longshort]: closed on target weight zero at 2.4381 → -0.04 R
-- PUMP: target +6% of pot, holding +7% → decrease
-- PUMP: resized to 6% of pot, stop 0
-- TRUMP: target -6% of pot, holding -6% → hold
-- VVV: target +0% of pot, holding +6% → close
-- VVV [longshort]: closed on target weight zero at 26.238 → -0.01 R
-- XPL: target -6% of pot, holding -7% → decrease
-- XPL: resized to 6% of pot, stop 0.04709
-- XRP: target +0% of pot, holding +6% → close
-- XRP [longshort]: closed on target weight zero at 0.76689 → -0.10 R
-- ZEC: target +0% of pot, holding -6% → close
-- ZEC [longshort]: closed on target weight zero at 659.87 → +0.12 R
-- ZRO: target -6% of pot, holding -7% → hold
-- kPEPE: target +6% of pot, holding +7% → decrease
-- kPEPE: resized to 6% of pot, stop 0
-- FARTCOIN: target +6% of pot, holding +0% → open
-- FARTCOIN: ENTERED FARTCOIN long [longshort] · book tier L · stop 0 (100.0% away) · size 5.7% of pot at 3x · risk 5.67% of pot
-- LTC: target +6% of pot, holding +0% → open
-- LTC: ENTERED LTC long [longshort] · book tier L · stop 0 (100.0% away) · size 5.7% of pot at 3x · risk 5.67% of pot
-- MON: target -6% of pot, holding -0% → open
-- MON: ENTERED MON short [longshort] · book tier S · stop 0.016062 (100.0% away) · size 5.7% of pot at 3x · risk 5.67% of pot
-- NEAR: target -6% of pot, holding -0% → open
-- NEAR: ENTERED NEAR short [longshort] · book tier S · stop 4.4798 (100.0% away) · size 5.7% of pot at 3x · risk 5.67% of pot
-- TAO: target +6% of pot, holding +0% → open
-- TAO: ENTERED TAO long [longshort] · book tier L · stop 0 (100.0% away) · size 5.7% of pot at 3x · risk 5.67% of pot
-- WLFI: target -6% of pot, holding -0% → open
-- WLFI: ENTERED WLFI short [longshort] · book tier S · stop 0.012908 (100.0% away) · size 5.7% of pot at 3x · risk 5.67% of pot
-- evaluated 22 names · 0 triggers · 1 refused · 0 proposed · 6 entered · 16 open
+- BTC weekly Bearish · daily Bearish · data 66 min after the bar close
+- long-short book 2026-12-17: the day's book stands (decided 00:05 UTC); long AAVE, ENA, ETH, FARTCOIN, LTC, PUMP, TAO, kPEPE · short BNB, LINK, MON, NEAR, TRUMP, WLFI, XPL, ZRO; nothing pending
+- evaluated 16 names · 0 triggers · 0 refused · 0 proposed · 0 entered · 16 open

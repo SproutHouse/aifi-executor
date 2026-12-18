@@ -1,5 +1,5 @@
 {
-  "t": "2026-12-18T00:05:55Z",
+  "t": "2026-12-18T01:05:56Z",
   "agent": "shadow-01",
   "tf": "1d",
   "mode": "paper",
@@ -30,64 +30,23 @@
   "open_proposals": [],
   "throttle": {
     "multiplier": 1.0,
-    "drawdown_pct": 5.1740338944065005,
+    "drawdown_pct": 5.243891845790358,
     "halt": false,
     "peak": 1000.0
   },
   "halt": false,
   "fleet_mult": 1.0,
   "counts": {
-    "evaluated": 22,
+    "evaluated": 16,
     "triggers": 0,
-    "refused": 1,
+    "refused": 0,
     "proposed": 0,
-    "entered": 6
+    "entered": 0
   },
   "summary": [
-    "BTC weekly Bearish · daily Bearish · data 6 min after the bar close",
-    "long-short book 2026-12-17: 29 names ranked of 30 eligible (top 30 by Hyperliquid volume); long AAVE, ENA, ETH, FARTCOIN, LTC, PUMP, TAO, kPEPE · short BNB, LINK, MON, NEAR, TRUMP, WLFI, XPL, ZRO",
-    "long-short book: refused at leg formation, so left out of that side's leg today: short STRK (funding -61%/yr against shorts beyond -30%)",
-    "long-short book: no second source for the price band, so it was not checked for 5 of 30 eligible names: FARTCOIN (no Binance FARTCOINUSDT pair); LIT (Binance LITUSDT not trading: last trade 58 h ago); VVV (no Binance VVVUSDT pair); XMR (Binance XMRUSDT not trading: last trade 58 h ago); kPEPE (no Binance kPEPEUSDT pair)",
-    "AAVE: target +6% of pot, holding +7% → hold",
-    "AVAX: target +0% of pot, holding -6% → close",
-    "AVAX [longshort]: closed on target weight zero at 5.9513 → +0.05 R",
-    "BNB: target -6% of pot, holding -7% → hold",
-    "DOGE: target +0% of pot, holding +7% → close",
-    "DOGE [longshort]: closed on target weight zero at 0.045915 → -0.22 R",
-    "ENA: target +6% of pot, holding +9% → decrease",
-    "ENA: resized to 6% of pot, stop 0",
-    "ETH: target +6% of pot, holding +7% → hold",
-    "LINK: target -6% of pot, holding -7% → decrease",
-    "LINK: resized to 6% of pot, stop 14.36",
-    "LIT: target +0% of pot, holding -9% → close",
-    "LIT [longshort]: closed on target weight zero at 2.4381 → -0.04 R",
-    "PUMP: target +6% of pot, holding +7% → decrease",
-    "PUMP: resized to 6% of pot, stop 0",
-    "TRUMP: target -6% of pot, holding -6% → hold",
-    "VVV: target +0% of pot, holding +6% → close",
-    "VVV [longshort]: closed on target weight zero at 26.238 → -0.01 R",
-    "XPL: target -6% of pot, holding -7% → decrease",
-    "XPL: resized to 6% of pot, stop 0.04709",
-    "XRP: target +0% of pot, holding +6% → close",
-    "XRP [longshort]: closed on target weight zero at 0.76689 → -0.10 R",
-    "ZEC: target +0% of pot, holding -6% → close",
-    "ZEC [longshort]: closed on target weight zero at 659.87 → +0.12 R",
-    "ZRO: target -6% of pot, holding -7% → hold",
-    "kPEPE: target +6% of pot, holding +7% → decrease",
-    "kPEPE: resized to 6% of pot, stop 0",
-    "FARTCOIN: target +6% of pot, holding +0% → open",
-    "FARTCOIN: ENTERED FARTCOIN long [longshort] · book tier L · stop 0 (100.0% away) · size 5.7% of pot at 3x · risk 5.67% of pot",
-    "LTC: target +6% of pot, holding +0% → open",
-    "LTC: ENTERED LTC long [longshort] · book tier L · stop 0 (100.0% away) · size 5.7% of pot at 3x · risk 5.67% of pot",
-    "MON: target -6% of pot, holding -0% → open",
-    "MON: ENTERED MON short [longshort] · book tier S · stop 0.016062 (100.0% away) · size 5.7% of pot at 3x · risk 5.67% of pot",
-    "NEAR: target -6% of pot, holding -0% → open",
-    "NEAR: ENTERED NEAR short [longshort] · book tier S · stop 4.4798 (100.0% away) · size 5.7% of pot at 3x · risk 5.67% of pot",
-    "TAO: target +6% of pot, holding +0% → open",
-    "TAO: ENTERED TAO long [longshort] · book tier L · stop 0 (100.0% away) · size 5.7% of pot at 3x · risk 5.67% of pot",
-    "WLFI: target -6% of pot, holding -0% → open",
-    "WLFI: ENTERED WLFI short [longshort] · book tier S · stop 0.012908 (100.0% away) · size 5.7% of pot at 3x · risk 5.67% of pot",
-    "evaluated 22 names · 0 triggers · 1 refused · 0 proposed · 6 entered · 16 open"
+    "BTC weekly Bearish · daily Bearish · data 66 min after the bar close",
+    "long-short book 2026-12-17: the day's book stands (decided 00:05 UTC); long AAVE, ENA, ETH, FARTCOIN, LTC, PUMP, TAO, kPEPE · short BNB, LINK, MON, NEAR, TRUMP, WLFI, XPL, ZRO; nothing pending",
+    "evaluated 16 names · 0 triggers · 0 refused · 0 proposed · 0 entered · 16 open"
   ],
   "readings": [
     {
@@ -100,27 +59,11 @@
       "line": null,
       "close": 91.66,
       "trigger": null,
-      "why": "long leg, weight +5.7% of equity",
+      "why": "long leg, weight +5.7% of equity (decided 00:05 UTC)",
       "vol_m": null,
-      "funding_pct": 10.950000000000001,
+      "funding_pct": -9.0283188,
       "days": 200,
-      "mark": 92.132
-    },
-    {
-      "coin": "AVAX",
-      "book": "longshort",
-      "weekly": null,
-      "daily": null,
-      "h4": null,
-      "range": null,
-      "line": null,
-      "close": 5.9166,
-      "trigger": null,
-      "why": "not in this week's book",
-      "vol_m": null,
-      "funding_pct": 10.950000000000001,
-      "days": 200,
-      "mark": 5.9483
+      "mark": 92.3852
     },
     {
       "coin": "BNB",
@@ -132,27 +75,11 @@
       "line": null,
       "close": 435.4,
       "trigger": null,
-      "why": "short leg, weight -5.7% of equity",
+      "why": "short leg, weight -5.7% of equity (decided 00:05 UTC)",
       "vol_m": null,
       "funding_pct": 10.950000000000001,
       "days": 200,
-      "mark": 437.187
-    },
-    {
-      "coin": "DOGE",
-      "book": "longshort",
-      "weekly": null,
-      "daily": null,
-      "h4": null,
-      "range": null,
-      "line": null,
-      "close": 0.045649,
-      "trigger": null,
-      "why": "not in this week's book",
-      "vol_m": null,
-      "funding_pct": 10.950000000000001,
-      "days": 200,
-      "mark": 0.045938
+      "mark": 439.23
     },
     {
       "coin": "ENA",
@@ -164,11 +91,11 @@
       "line": null,
       "close": 0.11584,
       "trigger": null,
-      "why": "long leg, weight +5.7% of equity",
+      "why": "long leg, weight +5.7% of equity (decided 00:05 UTC)",
       "vol_m": null,
       "funding_pct": 10.950000000000001,
       "days": 200,
-      "mark": 0.11739
+      "mark": 0.11777
     },
     {
       "coin": "ETH",
@@ -180,11 +107,11 @@
       "line": null,
       "close": 1437.1,
       "trigger": null,
-      "why": "long leg, weight +5.7% of equity",
+      "why": "long leg, weight +5.7% of equity (decided 00:05 UTC)",
       "vol_m": null,
-      "funding_pct": 10.950000000000001,
+      "funding_pct": -1.6058832000000003,
       "days": 200,
-      "mark": 1448.07
+      "mark": 1453.2
     },
     {
       "coin": "FARTCOIN",
@@ -196,11 +123,11 @@
       "line": null,
       "close": 0.06806,
       "trigger": null,
-      "why": "long leg, weight +5.7% of equity",
+      "why": "long leg, weight +5.7% of equity (decided 00:05 UTC)",
       "vol_m": null,
       "funding_pct": 10.950000000000001,
       "days": 200,
-      "mark": 0.06864
+      "mark": 0.06946
     },
     {
       "coin": "LINK",
@@ -212,27 +139,11 @@
       "line": null,
       "close": 7.46,
       "trigger": null,
-      "why": "short leg, weight -5.7% of equity",
+      "why": "short leg, weight -5.7% of equity (decided 00:05 UTC)",
       "vol_m": null,
       "funding_pct": 10.950000000000001,
       "days": 200,
-      "mark": 7.51497
-    },
-    {
-      "coin": "LIT",
-      "book": "longshort",
-      "weekly": null,
-      "daily": null,
-      "h4": null,
-      "range": null,
-      "line": null,
-      "close": 2.4196,
-      "trigger": null,
-      "why": "not in this week's book",
-      "vol_m": null,
-      "funding_pct": 10.950000000000001,
-      "days": 200,
-      "mark": 2.4369
+      "mark": 7.5836
     },
     {
       "coin": "LTC",
@@ -244,11 +155,11 @@
       "line": null,
       "close": 41.076,
       "trigger": null,
-      "why": "long leg, weight +5.7% of equity",
+      "why": "long leg, weight +5.7% of equity (decided 00:05 UTC)",
       "vol_m": null,
       "funding_pct": 10.950000000000001,
       "days": 200,
-      "mark": 40.938
+      "mark": 41.025
     },
     {
       "coin": "MON",
@@ -260,11 +171,11 @@
       "line": null,
       "close": 0.007978,
       "trigger": null,
-      "why": "short leg, weight -5.7% of equity",
+      "why": "short leg, weight -5.7% of equity (decided 00:05 UTC)",
       "vol_m": null,
       "funding_pct": 10.950000000000001,
       "days": 200,
-      "mark": 0.008035
+      "mark": 0.00801
     },
     {
       "coin": "NEAR",
@@ -276,11 +187,11 @@
       "line": null,
       "close": 2.2331,
       "trigger": null,
-      "why": "short leg, weight -5.7% of equity",
+      "why": "short leg, weight -5.7% of equity (decided 00:05 UTC)",
       "vol_m": null,
-      "funding_pct": 10.950000000000001,
+      "funding_pct": 10.7876772,
       "days": 200,
-      "mark": 2.241
+      "mark": 2.2596
     },
     {
       "coin": "PUMP",
@@ -292,11 +203,11 @@
       "line": null,
       "close": 0.00253,
       "trigger": null,
-      "why": "long leg, weight +5.7% of equity",
+      "why": "long leg, weight +5.7% of equity (decided 00:05 UTC)",
       "vol_m": null,
       "funding_pct": 10.950000000000001,
       "days": 200,
-      "mark": 0.002539
+      "mark": 0.002573
     },
     {
       "coin": "TAO",
@@ -308,11 +219,11 @@
       "line": null,
       "close": 159.34,
       "trigger": null,
-      "why": "long leg, weight +5.7% of equity",
+      "why": "long leg, weight +5.7% of equity (decided 00:05 UTC)",
       "vol_m": null,
       "funding_pct": 10.950000000000001,
       "days": 200,
-      "mark": 160.52
+      "mark": 161.3
     },
     {
       "coin": "TRUMP",
@@ -324,27 +235,11 @@
       "line": null,
       "close": 0.76011,
       "trigger": null,
-      "why": "short leg, weight -5.7% of equity",
+      "why": "short leg, weight -5.7% of equity (decided 00:05 UTC)",
       "vol_m": null,
-      "funding_pct": 10.950000000000001,
+      "funding_pct": -33.65154,
       "days": 200,
-      "mark": 0.76279
-    },
-    {
-      "coin": "VVV",
-      "book": "longshort",
-      "weekly": null,
-      "daily": null,
-      "h4": null,
-      "range": null,
-      "line": null,
-      "close": 26.123,
-      "trigger": null,
-      "why": "not in this week's book",
-      "vol_m": null,
-      "funding_pct": 10.950000000000001,
-      "days": 200,
-      "mark": 26.2516
+      "mark": 0.77083
     },
     {
       "coin": "WLFI",
@@ -356,11 +251,11 @@
       "line": null,
       "close": 0.00644,
       "trigger": null,
-      "why": "short leg, weight -5.7% of equity",
+      "why": "short leg, weight -5.7% of equity (decided 00:05 UTC)",
       "vol_m": null,
-      "funding_pct": -16.6340136,
+      "funding_pct": -49.8684024,
       "days": 200,
-      "mark": 0.006457
+      "mark": 0.006461
     },
     {
       "coin": "XPL",
@@ -372,43 +267,11 @@
       "line": null,
       "close": 0.02479,
       "trigger": null,
-      "why": "short leg, weight -5.7% of equity",
+      "why": "short leg, weight -5.7% of equity (decided 00:05 UTC)",
       "vol_m": null,
       "funding_pct": 10.950000000000001,
       "days": 200,
-      "mark": 0.024925
-    },
-    {
-      "coin": "XRP",
-      "book": "longshort",
-      "weekly": null,
-      "daily": null,
-      "h4": null,
-      "range": null,
-      "line": null,
-      "close": 0.76203,
-      "trigger": null,
-      "why": "not in this week's book",
-      "vol_m": null,
-      "funding_pct": 10.950000000000001,
-      "days": 200,
-      "mark": 0.76727
-    },
-    {
-      "coin": "ZEC",
-      "book": "longshort",
-      "weekly": null,
-      "daily": null,
-      "h4": null,
-      "range": null,
-      "line": null,
-      "close": 656.95,
-      "trigger": null,
-      "why": "not in this week's book",
-      "vol_m": null,
-      "funding_pct": 10.950000000000001,
-      "days": 200,
-      "mark": 659.5375
+      "mark": 0.025061
     },
     {
       "coin": "ZRO",
@@ -420,11 +283,11 @@
       "line": null,
       "close": 0.64828,
       "trigger": null,
-      "why": "short leg, weight -5.7% of equity",
+      "why": "short leg, weight -5.7% of equity (decided 00:05 UTC)",
       "vol_m": null,
       "funding_pct": 10.950000000000001,
       "days": 200,
-      "mark": 0.65459
+      "mark": 0.6623
     },
     {
       "coin": "kPEPE",
@@ -436,13 +299,13 @@
       "line": null,
       "close": 0.003755,
       "trigger": null,
-      "why": "long leg, weight +5.7% of equity",
+      "why": "long leg, weight +5.7% of equity (decided 00:05 UTC)",
       "vol_m": null,
       "funding_pct": 10.950000000000001,
       "days": 200,
-      "mark": 0.003799
+      "mark": 0.003835
     }
   ],
-  "equity": 947.464823123489,
-  "hours_local": "19:05 EST"
+  "equity": 947.561718566526,
+  "hours_local": "20:05 EST"
 }
