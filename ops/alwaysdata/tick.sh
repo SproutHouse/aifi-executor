@@ -76,6 +76,11 @@ case "$MODE" in
     if [ "$code" -eq 0 ]; then streak agents ok; else
       streak agents fail "A bot's hourly cycle has failed for two hours in a row (exit $code). Its positions keep their stops; see the latest log in ~/aifi-host/logs on the server." 60
     fi
+    # the tokens' expiry dates and the lab's nightly (scripts/host_checks.py): last, so nothing here can delay a bot
+    while read -r name result message; do
+      [ -n "$name" ] || continue
+      streak "$name" "$result" "$message" 0
+    done < <("$PY" scripts/host_checks.py)
     ;;
   requests)
     sync_in || exit 1

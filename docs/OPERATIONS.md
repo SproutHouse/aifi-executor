@@ -124,6 +124,7 @@ everything that places no order. Everything lives in `ops/alwaysdata/`.
 | Halt, resume, fleet-halt, go-live | GitHub. These only edit files. |
 | Dashboard push | GitHub (`dashboard-sync`, on each state push, only the agents that changed). The Cloudflare token never leaves GitHub. |
 | Lab, research, runner-watch | GitHub, unchanged |
+| Token expiry and lab-nightly warnings | **server**: the end of `tick.sh cycle` |
 
 **One switch, `config/host.json`.** GitHub's cycle workflow and the server both read it, so exactly one of them
 runs cycles. Set `"host": "alwaysdata"` only after the server passes its install checks. To fail over: first disable
@@ -192,6 +193,8 @@ version: it must beat the incumbent on the last twelve months out of sample in t
 | "HALT: open without a stop" | the close after a failed stop also failed | open the exchange UI now, set a stop or close by hand, then `resume` |
 | "CYCLE ABORTED" | an unexpected error; state and the run record were still written | read the run log; exits ran up to the failure, stops are on the exchange |
 | "running paper instead of live" | secrets or SDK missing | add the secrets; check the install step |
+| "server token expires" / "lab's GitHub token expires" | sent 14 and 3 days ahead by the server's hourly cycle (`scripts/host_checks.py`) | regenerate the token it names, then put it where the alert says |
+| "The lab has not finished a night" | `factory/factory.json` is over 54 hours old (again after a week) | open the lab's last nightly run; check its token first |
 | No alerts at all | `ALERT_WEBHOOK` unset or wrong | set it; the log shows `alert (no channel)` |
 
 ## Local development
