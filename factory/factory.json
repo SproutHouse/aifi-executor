@@ -1,8 +1,8 @@
 {
  "v": 1,
- "gen": "2026-11-03T12:39:43Z",
+ "gen": "2026-12-23T13:06:34Z",
  "lab": {
-  "tried": 13205,
+  "tried": 13427,
   "survivors": 117,
   "by_family": {
    "rs_rotation": {
@@ -14,7 +14,7 @@
     "survived": 0
    },
    "donchian": {
-    "tried": 496,
+    "tried": 568,
     "survived": 0
    },
    "meanrev": {
@@ -42,23 +42,23 @@
     "survived": 0
    },
    "ls_xs": {
-    "tried": 44,
+    "tried": 75,
     "survived": 0
    },
    "trend_ens": {
-    "tried": 6,
+    "tried": 12,
     "survived": 0
    },
    "hold_vol": {
-    "tried": 8,
+    "tried": 15,
     "survived": 0
    },
    "sim_grammar": {
-    "tried": 948,
+    "tried": 1027,
     "survived": 0
    },
    "sim_event": {
-    "tried": 9,
+    "tried": 36,
     "survived": 0
    },
    "sim_setup": {
@@ -78,21 +78,21 @@
     "survived": 0
    }
   },
-  "last_batch": "2026-11-03",
+  "last_batch": "2026-12-23",
   "gates_version": 12,
   "vetoed": 113,
   "retired": 4,
   "funnel": {
-   "tested": 13205,
-   "passed_cheap": 11257,
+   "tested": 13427,
+   "passed_cheap": 11375,
    "passed_audit": 140,
    "waiting_holdout": 14,
    "passed_holdout": 117,
    "vetoed": 113
   },
   "last": {
-   "date": "2026-11-03",
-   "tried": 51,
+   "date": "2026-12-23",
+   "tried": 222,
    "passed": 0
   },
   "studies": [
@@ -105,10 +105,10 @@
   ]
  },
  "regime": {
-  "now": "bull",
-  "fine": "bull",
-  "since": "2026-08-24",
-  "as_of": "2026-11-02"
+  "now": "crisis",
+  "fine": "crisis",
+  "since": "2026-12-03",
+  "as_of": "2026-12-22"
  },
  "shortlist": [
   {
@@ -122,7 +122,7 @@
    "enabled": false,
    "live": false,
    "status": "retired",
-   "days": 35.5,
+   "days": 85.5,
    "backtest": {
     "sharpe": 1.132,
     "cagr_pct": 17.32,
@@ -148,8 +148,8 @@
    "deflated_at_trial": 0.9971,
    "deflated_now": 0.6483,
    "trials_now": 258,
-   "deflated_alpha_now": 0.0107,
-   "search_k": 2687,
+   "deflated_alpha_now": 0.0103,
+   "search_k": 2845,
    "rw_p": 1.0,
    "verdict_now": "unproven",
    "verdict_now_why": "does not beat Bitcoin at the same risk over development (-3.4%/yr)",
@@ -295,7 +295,7 @@
    "enabled": false,
    "live": false,
    "status": "retired",
-   "days": 31.5,
+   "days": 81.5,
    "backtest": {
     "sharpe": 1.609,
     "cagr_pct": 31.29,
@@ -321,11 +321,11 @@
    "deflated_at_trial": 0.9932,
    "deflated_now": 0.9084,
    "trials_now": 245,
-   "deflated_alpha_now": 0.1617,
-   "search_k": 2687,
-   "rw_p": 0.9857,
+   "deflated_alpha_now": 0.158,
+   "search_k": 2845,
+   "rw_p": 0.9911,
    "verdict_now": "unproven",
-   "verdict_now_why": "Romano-Wolf adjusted p 0.986 is above 0.1",
+   "verdict_now_why": "Romano-Wolf adjusted p 0.991 is above 0.1",
    "bench": {
     "dev": {
      "days": 3346,
@@ -469,7 +469,7 @@
    "enabled": false,
    "live": false,
    "status": "retired",
-   "days": 29.5,
+   "days": 79.5,
    "backtest": {
     "sharpe": 1.751,
     "cagr_pct": 32.29,
@@ -495,11 +495,11 @@
    "deflated_at_trial": 0.9979,
    "deflated_now": 0.932,
    "trials_now": 245,
-   "deflated_alpha_now": 0.3389,
-   "search_k": 2687,
-   "rw_p": 0.9332,
+   "deflated_alpha_now": 0.3333,
+   "search_k": 2845,
+   "rw_p": 0.9488,
    "verdict_now": "unproven",
-   "verdict_now_why": "Romano-Wolf adjusted p 0.933 is above 0.1",
+   "verdict_now_why": "Romano-Wolf adjusted p 0.949 is above 0.1",
    "bench": {
     "dev": {
      "days": 3346,
@@ -643,7 +643,7 @@
    "enabled": false,
    "live": false,
    "status": "retired",
-   "days": 16.5,
+   "days": 66.5,
    "backtest": {
     "sharpe": 1.574,
     "cagr_pct": 29.81,
@@ -669,11 +669,11 @@
    "deflated_at_trial": 0.9913,
    "deflated_now": 0.5264,
    "trials_now": 245,
-   "deflated_alpha_now": 0.2544,
-   "search_k": 2687,
-   "rw_p": 0.9894,
+   "deflated_alpha_now": 0.2496,
+   "search_k": 2845,
+   "rw_p": 0.9926,
    "verdict_now": "unproven",
-   "verdict_now_why": "Romano-Wolf adjusted p 0.989 is above 0.1",
+   "verdict_now_why": "Romano-Wolf adjusted p 0.993 is above 0.1",
    "bench": {
     "dev": {
      "days": 3561,
@@ -688,14 +688,14 @@
     },
     "holdout": {
      "days": 383,
-     "bot_pct": 9.54,
+     "bot_pct": 10.32,
      "btc_pct": -28.0,
-     "btc_same_risk_pct": -8.63,
-     "excess_pct_yr": 17.28,
-     "excess_t": 1.14,
-     "sharpe_bot": 0.64,
+     "btc_same_risk_pct": -8.61,
+     "excess_pct_yr": 17.93,
+     "excess_t": 1.19,
+     "sharpe_bot": 0.69,
      "sharpe_btc": -0.49,
-     "sharpe_diff_z": 1.02
+     "sharpe_diff_z": 1.06
     },
     "paper": null
    },
@@ -720,7 +720,7 @@
      {
       "check": "runs healthy",
       "ok": false,
-      "detail": "fresh, successful runs on 0 of 16 days a run was due (0%, needs 95%)"
+      "detail": "fresh, successful runs on 0 of 66 days a run was due (0%, needs 95%)"
      },
      {
       "check": "orders placed",
@@ -740,11 +740,11 @@
    },
    "evidence": {
     "level": "weak",
-    "alpha_t_own": 0.93,
-    "alpha_t_btc": 0.92,
+    "alpha_t_own": 0.99,
+    "alpha_t_btc": 0.98,
     "needed_t": 2.0,
     "unseen_days": 383,
-    "months_more": 46.9
+    "months_more": 39.9
    },
    "sequential": {
     "agent": "arena-04",
@@ -788,7 +788,7 @@
     "same targets as the backtest: engine targets matched the backtest's on 0 of 0 coin-days where either holds something, and named the same coins on 0 of 0 days (needs 80% of each, at least 10 coin-days)",
     "same coins as the backtest: held the same coins as the backtest replay on 0 of 0 days (needs 80%)",
     "return matches the backtest: only 0 paper days to compare with the backtest replay (needs 5)",
-    "runs healthy: fresh, successful runs on 0 of 16 days a run was due (0%, needs 95%)",
+    "runs healthy: fresh, successful runs on 0 of 66 days a run was due (0%, needs 95%)",
     "orders placed: 0 orders filled since enrolment (needs 10)",
     "days invested: held positions on 0 days (needs 15)",
     "edge not confirmed on unseen data (forward: not in the frozen forward set; prereg: not a pre-registered hypothesis; sequential: paper sequential test waiting)"
@@ -796,29 +796,29 @@
   }
  ],
  "honesty": {
-  "as_of": "2026-11-03",
-  "k": 2687,
-  "luck_t": 3.526,
-  "need_t": 5.171,
-  "spa_p": 0.24101382488479262,
-  "rc_p": 0.24285714285714285,
+  "as_of": "2026-12-23",
+  "k": 2845,
+  "luck_t": 3.541,
+  "need_t": 5.186,
+  "spa_p": 0.25566502463054186,
+  "rc_p": 0.2576354679802956,
   "best": "don-839854d0",
-  "strategies": 2043,
-  "report": "reports/honesty/2026-11-03.md"
+  "strategies": 2196,
+  "report": "reports/honesty/2026-12-23.md"
  },
  "fleet": {
-  "regime": "bull",
-  "window": "2023-06-01 → 2026-11-02",
+  "regime": "crisis",
+  "window": "2023-06-01 → 2026-12-21",
   "members": [
    {
     "agent": "trend-1d",
     "name": "Trend",
     "kind": "directional",
     "mode": "paper",
-    "vol_pct": 20.1,
+    "vol_pct": 19.7,
     "erc_pct": 100.0,
-    "regime_w": 1.0,
-    "share_pct": 100.0,
+    "regime_w": 0.0,
+    "share_pct": 0.0,
     "bet": [
      "trend-1d"
     ]
@@ -874,28 +874,28 @@
    "rho": 54.539,
    "plan_days": 365,
    "uses_backtest": false,
-   "paper_days": 34,
-   "evidence_days": 14,
+   "paper_days": 86,
+   "evidence_days": 66,
    "breaches": 0,
-   "verdict": "continue",
-   "decided": null,
-   "why": "14 evidence days of the 30 before any decision",
+   "verdict": "no edge",
+   "decided": "2026-12-03",
+   "why": "upper bound below 6%/yr against cash on 2026-12-03 (futility 0.1 split over 1)",
    "yardsticks": {
     "cash": {
-     "n": 14,
-     "mean_apr": 4.14,
-     "sd_apr": 0.69,
-     "lower_apr": -13.1,
-     "upper_apr": 18.79,
-     "z": 4.383,
-     "edge_boundary": 18.253,
-     "z_futility": -1.971,
-     "futility_boundary": 15.509,
+     "n": 66,
+     "mean_apr": 0.98,
+     "sd_apr": 0.47,
+     "lower_apr": -2.53,
+     "upper_apr": 4.02,
+     "z": 7.121,
+     "edge_boundary": 25.556,
+     "z_futility": -36.532,
+     "futility_boundary": 22.112,
      "hedge": 0.0
     }
    },
-   "days_to_edge_at_pace": 78,
-   "last_day": "2026-10-30",
+   "days_to_edge_at_pace": null,
+   "last_day": "2026-12-21",
    "enabled": true
   },
   {
@@ -911,14 +911,40 @@
    "rho": 54.539,
    "plan_days": 365,
    "uses_backtest": false,
-   "paper_days": 12,
-   "evidence_days": 0,
+   "paper_days": 64,
+   "evidence_days": 44,
    "breaches": 0,
-   "verdict": "waiting",
+   "verdict": "continue",
    "decided": null,
-   "yardsticks": {},
+   "why": "not enough evidence either way: own +3.5%/yr (always-valid -130.2 to +137.3); btc +121.0%/yr (always-valid -132.5 to +374.5)",
+   "yardsticks": {
+    "own": {
+     "n": 44,
+     "mean_apr": 3.54,
+     "sd_apr": 13.58,
+     "lower_apr": -130.23,
+     "upper_apr": 137.3,
+     "z": 0.599,
+     "edge_boundary": 22.678,
+     "z_futility": -1.096,
+     "futility_boundary": 22.678,
+     "hedge": -0.037
+    },
+    "btc": {
+     "n": 44,
+     "mean_apr": 121.04,
+     "sd_apr": 25.74,
+     "lower_apr": -132.47,
+     "upper_apr": 374.54,
+     "z": 10.828,
+     "edge_boundary": 22.678,
+     "z_futility": 9.933,
+     "futility_boundary": 22.678,
+     "hedge": 0.202
+    }
+   },
    "days_to_edge_at_pace": null,
-   "why": "12 paper days: the first 20 only set the hedge ratios; evidence starts after them",
+   "last_day": "2026-12-21",
    "enabled": true
   },
   {
@@ -934,40 +960,40 @@
    "rho": 54.539,
    "plan_days": 365,
    "uses_backtest": false,
-   "paper_days": 34,
-   "evidence_days": 14,
+   "paper_days": 86,
+   "evidence_days": 66,
    "breaches": 0,
    "verdict": "continue",
    "decided": null,
-   "why": "14 evidence days of the 30 before any decision",
+   "why": "not enough evidence either way: own +42.4%/yr (always-valid -37.2 to +122.0); btc +99.6%/yr (always-valid -40.6 to +239.8)",
    "yardsticks": {
     "own": {
-     "n": 14,
-     "mean_apr": 50.12,
-     "sd_apr": 13.16,
-     "lower_apr": -277.58,
-     "upper_apr": 377.83,
-     "z": 2.792,
-     "edge_boundary": 18.253,
-     "z_futility": 2.235,
-     "futility_boundary": 18.253,
-     "hedge": 0.405
+     "n": 66,
+     "mean_apr": 42.44,
+     "sd_apr": 10.76,
+     "lower_apr": -37.16,
+     "upper_apr": 122.04,
+     "z": 13.626,
+     "edge_boundary": 25.556,
+     "z_futility": 10.415,
+     "futility_boundary": 25.556,
+     "hedge": 0.042
     },
     "btc": {
-     "n": 14,
-     "mean_apr": 50.74,
-     "sd_apr": 15.15,
-     "lower_apr": -326.71,
-     "upper_apr": 428.19,
-     "z": 2.454,
-     "edge_boundary": 18.253,
-     "z_futility": 1.97,
-     "futility_boundary": 18.253,
-     "hedge": 0.557
+     "n": 66,
+     "mean_apr": 99.56,
+     "sd_apr": 18.95,
+     "lower_apr": -40.63,
+     "upper_apr": 239.76,
+     "z": 18.149,
+     "edge_boundary": 25.556,
+     "z_futility": 16.326,
+     "futility_boundary": 25.556,
+     "hedge": 0.167
     }
    },
-   "days_to_edge_at_pace": 238,
-   "last_day": "2026-10-30",
+   "days_to_edge_at_pace": 120,
+   "last_day": "2026-12-21",
    "enabled": true
   }
  ],
@@ -977,5 +1003,6 @@
    "until": "a rebuilt carry simulator (v2) can judge it across funding regimes",
    "why": "the owner's D4 of 2026-10-30: weeks of paper judge nothing and carry's market (rich funding) has not come; its simulator cannot fail yet. Neither funding the live step nor retiring it"
   }
- }
+ },
+ "token_expires": "2027-06-01T06:00:00Z"
 }
