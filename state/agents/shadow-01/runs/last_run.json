@@ -1,5 +1,5 @@
 {
-  "t": "2026-12-24T00:06:02Z",
+  "t": "2026-12-24T01:06:00Z",
   "agent": "shadow-01",
   "tf": "1d",
   "mode": "paper",
@@ -30,7 +30,7 @@
   "open_proposals": [],
   "throttle": {
     "multiplier": 1.0,
-    "drawdown_pct": 3.92995727823643,
+    "drawdown_pct": 3.913145711221432,
     "halt": false,
     "peak": 1000.0
   },
@@ -44,7 +44,7 @@
     "entered": 0
   },
   "summary": [
-    "BTC weekly Bearish · daily Bearish · data 6 min after the bar close",
+    "BTC weekly Bearish · daily Bearish · data 66 min after the bar close",
     "long-short book: between rebalances (next on 2026-12-24); 16 names held as they drift",
     "evaluated 16 names · 0 triggers · 0 refused · 0 proposed · 0 entered · 16 open"
   ],
@@ -63,7 +63,7 @@
       "vol_m": null,
       "funding_pct": 10.950000000000001,
       "days": 200,
-      "mark": 454.48
+      "mark": 453.19
     },
     {
       "coin": "TRUMP",
@@ -77,9 +77,9 @@
       "trigger": null,
       "why": "short leg, held between rebalances",
       "vol_m": null,
-      "funding_pct": -49.0118496,
+      "funding_pct": -58.3629744,
       "days": 200,
-      "mark": 0.76439
+      "mark": 0.75936
     },
     {
       "coin": "ZRO",
@@ -95,7 +95,7 @@
       "vol_m": null,
       "funding_pct": 10.950000000000001,
       "days": 200,
-      "mark": 0.61388
+      "mark": 0.60864
     },
     {
       "coin": "AAVE",
@@ -109,9 +109,9 @@
       "trigger": null,
       "why": "long leg, held between rebalances",
       "vol_m": null,
-      "funding_pct": 10.950000000000001,
+      "funding_pct": 8.2784628,
       "days": 200,
-      "mark": 92.355
+      "mark": 92.477
     },
     {
       "coin": "ENA",
@@ -127,7 +127,7 @@
       "vol_m": null,
       "funding_pct": 10.950000000000001,
       "days": 200,
-      "mark": 0.12631
+      "mark": 0.12613
     },
     {
       "coin": "ETH",
@@ -143,7 +143,7 @@
       "vol_m": null,
       "funding_pct": 10.950000000000001,
       "days": 200,
-      "mark": 1527.8
+      "mark": 1528.2
     },
     {
       "coin": "LINK",
@@ -159,7 +159,7 @@
       "vol_m": null,
       "funding_pct": 10.950000000000001,
       "days": 200,
-      "mark": 7.7226
+      "mark": 7.7161
     },
     {
       "coin": "PUMP",
@@ -175,7 +175,7 @@
       "vol_m": null,
       "funding_pct": 10.950000000000001,
       "days": 200,
-      "mark": 0.002786
+      "mark": 0.002763
     },
     {
       "coin": "XPL",
@@ -191,7 +191,7 @@
       "vol_m": null,
       "funding_pct": 10.950000000000001,
       "days": 200,
-      "mark": 0.024987
+      "mark": 0.02495
     },
     {
       "coin": "kPEPE",
@@ -205,9 +205,9 @@
       "trigger": null,
       "why": "long leg, held between rebalances",
       "vol_m": null,
-      "funding_pct": -24.5461332,
+      "funding_pct": -22.867892400000002,
       "days": 200,
-      "mark": 0.003901
+      "mark": 0.003889
     },
     {
       "coin": "FARTCOIN",
@@ -223,7 +223,7 @@
       "vol_m": null,
       "funding_pct": 10.950000000000001,
       "days": 200,
-      "mark": 0.06574
+      "mark": 0.06517
     },
     {
       "coin": "LTC",
@@ -239,7 +239,7 @@
       "vol_m": null,
       "funding_pct": 10.950000000000001,
       "days": 200,
-      "mark": 42.282
+      "mark": 42.066
     },
     {
       "coin": "MON",
@@ -255,7 +255,7 @@
       "vol_m": null,
       "funding_pct": 10.950000000000001,
       "days": 200,
-      "mark": 0.008346
+      "mark": 0.008385
     },
     {
       "coin": "NEAR",
@@ -271,7 +271,7 @@
       "vol_m": null,
       "funding_pct": 10.950000000000001,
       "days": 200,
-      "mark": 2.21536
+      "mark": 2.2002
     },
     {
       "coin": "TAO",
@@ -287,7 +287,7 @@
       "vol_m": null,
       "funding_pct": 10.950000000000001,
       "days": 200,
-      "mark": 168.54
+      "mark": 168.99
     },
     {
       "coin": "WLFI",
@@ -301,11 +301,11 @@
       "trigger": null,
       "why": "short leg, held between rebalances",
       "vol_m": null,
-      "funding_pct": -148.23488039999998,
+      "funding_pct": -106.78037040000001,
       "days": 200,
-      "mark": 0.006545
+      "mark": 0.006527
     }
   ],
-  "equity": 960.6308539717517,
-  "hours_local": "19:06 EST"
+  "equity": 960.8508694284018,
+  "hours_local": "20:06 EST"
 }
