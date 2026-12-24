@@ -1,5 +1,5 @@
 {
-  "t": "2026-12-23T02:06:01Z",
+  "t": "2026-12-24T00:05:51Z",
   "agent": "trend-1d",
   "tf": "1d",
   "mode": "paper",
@@ -27,7 +27,7 @@
     "entered": 0
   },
   "summary": [
-    "BTC weekly Bearish · daily Bearish · data 126 min after the bar close",
+    "BTC weekly Bearish · daily Bearish · data 6 min after the bar close",
     "BTC: target 0% of pot, holding 0% → none",
     "ETH: target 0% of pot, holding 0% → none",
     "evaluated 2 names · 0 triggers · 0 refused · 0 proposed · 0 entered · 0 open"
@@ -41,13 +41,13 @@
       "h4": null,
       "range": null,
       "line": null,
-      "close": 48031.0,
+      "close": 47052.0,
       "trigger": null,
-      "why": "close 48031 at or below its 50-day average 58409",
+      "why": "close 47052 at or below its 50-day average 57801",
       "vol_m": null,
       "funding_pct": 10.950000000000001,
       "days": 1500,
-      "mark": 46763.0
+      "mark": 47105.5
     },
     {
       "coin": "ETH",
@@ -57,15 +57,15 @@
       "h4": null,
       "range": null,
       "line": null,
-      "close": 1546.2,
+      "close": 1525.4,
       "trigger": null,
-      "why": "close 1546.2 at or below its 50-day average 1709.1",
+      "why": "close 1525.4 at or below its 50-day average 1694.1",
       "vol_m": null,
-      "funding_pct": 0.4906476000000001,
+      "funding_pct": 10.950000000000001,
       "days": 1500,
-      "mark": 1506.3
+      "mark": 1527.9
     }
   ],
   "equity": 947.3100793064124,
-  "hours_local": "21:06 EST"
+  "hours_local": "19:05 EST"
 }
