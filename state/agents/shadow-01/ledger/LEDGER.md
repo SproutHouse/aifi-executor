@@ -1,6 +1,6 @@
 # Ledger
 
-_Rendered 2026-12-25T01:06:08.307055Z in paper mode from state/positions_paper.json and state/ledger/*.jsonl. Do not edit._
+_Rendered 2026-12-25T02:06:12.720725Z in paper mode from state/positions_paper.json and state/ledger/*.jsonl. Do not edit._
 
 ## Open positions
 
@@ -86,6 +86,6 @@ _Rendered 2026-12-25T01:06:08.307055Z in paper mode from state/positions_paper.j
 
 ## Last run
 
-- BTC weekly Bearish · daily Bearish · data 66 min after the bar close
+- BTC weekly Bearish · daily Bearish · data 126 min after the bar close
 - long-short book 2026-12-24: the day's book stands (decided 00:06 UTC); long ENA, LTC, PONS, PUMP, STRK, VVV, XMR, kPEPE · short BNB, DOGE, FARTCOIN, NEAR, SOL, SUI, WLFI, ZRO; nothing pending
 - evaluated 16 names · 0 triggers · 0 refused · 0 proposed · 0 entered · 16 open
