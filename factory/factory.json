@@ -1,8 +1,8 @@
 {
  "v": 1,
- "gen": "2026-12-24T12:09:57Z",
+ "gen": "2026-12-25T11:58:45Z",
  "lab": {
-  "tried": 13498,
+  "tried": 13553,
   "survivors": 117,
   "by_family": {
    "rs_rotation": {
@@ -14,7 +14,7 @@
     "survived": 0
    },
    "donchian": {
-    "tried": 636,
+    "tried": 687,
     "survived": 0
    },
    "meanrev": {
@@ -42,7 +42,7 @@
     "survived": 0
    },
    "ls_xs": {
-    "tried": 76,
+    "tried": 77,
     "survived": 0
    },
    "trend_ens": {
@@ -54,11 +54,11 @@
     "survived": 0
    },
    "sim_grammar": {
-    "tried": 1028,
+    "tried": 1030,
     "survived": 0
    },
    "sim_event": {
-    "tried": 37,
+    "tried": 38,
     "survived": 0
    },
    "sim_setup": {
@@ -78,21 +78,21 @@
     "survived": 0
    }
   },
-  "last_batch": "2026-12-24",
+  "last_batch": "2026-12-25",
   "gates_version": 12,
   "vetoed": 113,
   "retired": 4,
   "funnel": {
-   "tested": 13498,
-   "passed_cheap": 11430,
+   "tested": 13553,
+   "passed_cheap": 11470,
    "passed_audit": 140,
    "waiting_holdout": 14,
    "passed_holdout": 117,
    "vetoed": 113
   },
   "last": {
-   "date": "2026-12-24",
-   "tried": 71,
+   "date": "2026-12-25",
+   "tried": 55,
    "passed": 0
   },
   "studies": [
@@ -108,7 +108,7 @@
   "now": "crisis",
   "fine": "crisis",
   "since": "2026-12-03",
-  "as_of": "2026-12-23"
+  "as_of": "2026-12-24"
  },
  "shortlist": [
   {
@@ -122,7 +122,7 @@
    "enabled": false,
    "live": false,
    "status": "retired",
-   "days": 86.5,
+   "days": 87.5,
    "backtest": {
     "sharpe": 1.132,
     "cagr_pct": 17.32,
@@ -148,8 +148,8 @@
    "deflated_at_trial": 0.9971,
    "deflated_now": 0.6483,
    "trials_now": 258,
-   "deflated_alpha_now": 0.0103,
-   "search_k": 2864,
+   "deflated_alpha_now": 0.0102,
+   "search_k": 2876,
    "rw_p": 1.0,
    "verdict_now": "unproven",
    "verdict_now_why": "does not beat Bitcoin at the same risk over development (-3.4%/yr)",
@@ -295,7 +295,7 @@
    "enabled": false,
    "live": false,
    "status": "retired",
-   "days": 82.5,
+   "days": 83.5,
    "backtest": {
     "sharpe": 1.609,
     "cagr_pct": 31.29,
@@ -321,9 +321,9 @@
    "deflated_at_trial": 0.9932,
    "deflated_now": 0.9084,
    "trials_now": 245,
-   "deflated_alpha_now": 0.1576,
-   "search_k": 2864,
-   "rw_p": 0.9911,
+   "deflated_alpha_now": 0.1574,
+   "search_k": 2876,
+   "rw_p": 0.991,
    "verdict_now": "unproven",
    "verdict_now_why": "Romano-Wolf adjusted p 0.991 is above 0.1",
    "bench": {
@@ -469,7 +469,7 @@
    "enabled": false,
    "live": false,
    "status": "retired",
-   "days": 80.5,
+   "days": 81.5,
    "backtest": {
     "sharpe": 1.751,
     "cagr_pct": 32.29,
@@ -495,11 +495,11 @@
    "deflated_at_trial": 0.9979,
    "deflated_now": 0.932,
    "trials_now": 245,
-   "deflated_alpha_now": 0.3327,
-   "search_k": 2864,
-   "rw_p": 0.9484,
+   "deflated_alpha_now": 0.3323,
+   "search_k": 2876,
+   "rw_p": 0.9486,
    "verdict_now": "unproven",
-   "verdict_now_why": "Romano-Wolf adjusted p 0.948 is above 0.1",
+   "verdict_now_why": "Romano-Wolf adjusted p 0.949 is above 0.1",
    "bench": {
     "dev": {
      "days": 3346,
@@ -643,7 +643,7 @@
    "enabled": false,
    "live": false,
    "status": "retired",
-   "days": 67.5,
+   "days": 68.5,
    "backtest": {
     "sharpe": 1.574,
     "cagr_pct": 29.81,
@@ -669,9 +669,9 @@
    "deflated_at_trial": 0.9913,
    "deflated_now": 0.5264,
    "trials_now": 245,
-   "deflated_alpha_now": 0.249,
-   "search_k": 2864,
-   "rw_p": 0.9926,
+   "deflated_alpha_now": 0.2487,
+   "search_k": 2876,
+   "rw_p": 0.9925,
    "verdict_now": "unproven",
    "verdict_now_why": "Romano-Wolf adjusted p 0.993 is above 0.1",
    "bench": {
@@ -688,14 +688,14 @@
     },
     "holdout": {
      "days": 383,
-     "bot_pct": 10.32,
+     "bot_pct": 9.54,
      "btc_pct": -28.0,
-     "btc_same_risk_pct": -8.61,
-     "excess_pct_yr": 17.93,
-     "excess_t": 1.19,
-     "sharpe_bot": 0.69,
+     "btc_same_risk_pct": -8.63,
+     "excess_pct_yr": 17.28,
+     "excess_t": 1.14,
+     "sharpe_bot": 0.64,
      "sharpe_btc": -0.49,
-     "sharpe_diff_z": 1.06
+     "sharpe_diff_z": 1.02
     },
     "paper": null
    },
@@ -720,7 +720,7 @@
      {
       "check": "runs healthy",
       "ok": false,
-      "detail": "fresh, successful runs on 0 of 67 days a run was due (0%, needs 95%)"
+      "detail": "fresh, successful runs on 0 of 68 days a run was due (0%, needs 95%)"
      },
      {
       "check": "orders placed",
@@ -740,11 +740,11 @@
    },
    "evidence": {
     "level": "weak",
-    "alpha_t_own": 0.99,
-    "alpha_t_btc": 0.98,
+    "alpha_t_own": 0.93,
+    "alpha_t_btc": 0.92,
     "needed_t": 2.0,
     "unseen_days": 383,
-    "months_more": 39.9
+    "months_more": 46.9
    },
    "sequential": {
     "agent": "arena-04",
@@ -788,7 +788,7 @@
     "same targets as the backtest: engine targets matched the backtest's on 0 of 0 coin-days where either holds something, and named the same coins on 0 of 0 days (needs 80% of each, at least 10 coin-days)",
     "same coins as the backtest: held the same coins as the backtest replay on 0 of 0 days (needs 80%)",
     "return matches the backtest: only 0 paper days to compare with the backtest replay (needs 5)",
-    "runs healthy: fresh, successful runs on 0 of 67 days a run was due (0%, needs 95%)",
+    "runs healthy: fresh, successful runs on 0 of 68 days a run was due (0%, needs 95%)",
     "orders placed: 0 orders filled since enrolment (needs 10)",
     "days invested: held positions on 0 days (needs 15)",
     "edge not confirmed on unseen data (forward: not in the frozen forward set; prereg: not a pre-registered hypothesis; sequential: paper sequential test waiting)"
@@ -796,15 +796,15 @@
   }
  ],
  "honesty": {
-  "as_of": "2026-12-24",
-  "k": 2864,
-  "luck_t": 3.543,
-  "need_t": 5.188,
-  "spa_p": 0.256575682382134,
-  "rc_p": 0.25856079404466503,
-  "best": "don-839854d0",
-  "strategies": 2214,
-  "report": "reports/honesty/2026-12-24.md"
+  "as_of": "2026-12-25",
+  "k": 2876,
+  "luck_t": 3.544,
+  "need_t": 5.189,
+  "spa_p": 0.2513715710723192,
+  "rc_p": 0.2533665835411471,
+  "best": "don-b0153ddd",
+  "strategies": 2226,
+  "report": "reports/honesty/2026-12-25.md"
  },
  "fleet": {
   "regime": "crisis",
@@ -874,28 +874,28 @@
    "rho": 54.539,
    "plan_days": 365,
    "uses_backtest": false,
-   "paper_days": 86,
-   "evidence_days": 66,
+   "paper_days": 89,
+   "evidence_days": 69,
    "breaches": 0,
    "verdict": "no edge",
    "decided": "2026-12-03",
    "why": "upper bound below 6%/yr against cash on 2026-12-03 (futility 0.1 split over 1)",
    "yardsticks": {
     "cash": {
-     "n": 66,
-     "mean_apr": 0.98,
-     "sd_apr": 0.47,
-     "lower_apr": -2.53,
-     "upper_apr": 4.02,
-     "z": 7.121,
-     "edge_boundary": 25.556,
-     "z_futility": -36.532,
-     "futility_boundary": 22.112,
+     "n": 69,
+     "mean_apr": 0.94,
+     "sd_apr": 0.46,
+     "lower_apr": -2.4,
+     "upper_apr": 3.82,
+     "z": 7.282,
+     "edge_boundary": 25.93,
+     "z_futility": -39.385,
+     "futility_boundary": 22.452,
      "hedge": 0.0
     }
    },
    "days_to_edge_at_pace": null,
-   "last_day": "2026-12-21",
+   "last_day": "2026-12-24",
    "enabled": true
   },
   {
@@ -911,40 +911,40 @@
    "rho": 54.539,
    "plan_days": 365,
    "uses_backtest": false,
-   "paper_days": 64,
-   "evidence_days": 44,
+   "paper_days": 67,
+   "evidence_days": 47,
    "breaches": 0,
    "verdict": "continue",
    "decided": null,
-   "why": "not enough evidence either way: own +3.8%/yr (always-valid -129.7 to +137.3); btc +121.0%/yr (always-valid -132.5 to +374.5)",
+   "why": "not enough evidence either way: own +2.7%/yr (always-valid -124.2 to +129.7); btc +92.3%/yr (always-valid -156.6 to +341.2)",
    "yardsticks": {
     "own": {
-     "n": 44,
-     "mean_apr": 3.79,
-     "sd_apr": 13.55,
-     "lower_apr": -129.68,
-     "upper_apr": 137.27,
-     "z": 0.645,
-     "edge_boundary": 22.678,
-     "z_futility": -1.054,
-     "futility_boundary": 22.678,
-     "hedge": -0.037
+     "n": 47,
+     "mean_apr": 2.73,
+     "sd_apr": 13.53,
+     "lower_apr": -124.24,
+     "upper_apr": 129.71,
+     "z": 0.497,
+     "edge_boundary": 23.086,
+     "z_futility": -1.321,
+     "futility_boundary": 23.086,
+     "hedge": -0.042
     },
     "btc": {
-     "n": 44,
-     "mean_apr": 121.04,
-     "sd_apr": 25.74,
-     "lower_apr": -132.47,
-     "upper_apr": 374.54,
-     "z": 10.828,
-     "edge_boundary": 22.678,
-     "z_futility": 9.933,
-     "futility_boundary": 22.678,
-     "hedge": 0.202
+     "n": 47,
+     "mean_apr": 92.35,
+     "sd_apr": 26.52,
+     "lower_apr": -156.55,
+     "upper_apr": 341.24,
+     "z": 8.566,
+     "edge_boundary": 23.086,
+     "z_futility": 7.638,
+     "futility_boundary": 23.086,
+     "hedge": 0.201
     }
    },
    "days_to_edge_at_pace": null,
-   "last_day": "2026-12-21",
+   "last_day": "2026-12-24",
    "enabled": true
   },
   {
@@ -960,40 +960,40 @@
    "rho": 54.539,
    "plan_days": 365,
    "uses_backtest": false,
-   "paper_days": 86,
-   "evidence_days": 66,
+   "paper_days": 89,
+   "evidence_days": 69,
    "breaches": 0,
    "verdict": "continue",
    "decided": null,
-   "why": "not enough evidence either way: own +42.4%/yr (always-valid -37.2 to +122.0); btc +99.6%/yr (always-valid -40.6 to +239.8)",
+   "why": "not enough evidence either way: own +39.1%/yr (always-valid -36.8 to +114.9); btc +87.2%/yr (always-valid -48.7 to +223.2)",
    "yardsticks": {
     "own": {
-     "n": 66,
-     "mean_apr": 42.44,
-     "sd_apr": 10.76,
-     "lower_apr": -37.16,
-     "upper_apr": 122.04,
-     "z": 13.626,
-     "edge_boundary": 25.556,
-     "z_futility": 10.415,
-     "futility_boundary": 25.556,
-     "hedge": 0.042
+     "n": 69,
+     "mean_apr": 39.06,
+     "sd_apr": 10.56,
+     "lower_apr": -36.79,
+     "upper_apr": 114.91,
+     "z": 13.354,
+     "edge_boundary": 25.93,
+     "z_futility": 9.935,
+     "futility_boundary": 25.93,
+     "hedge": 0.04
     },
     "btc": {
-     "n": 66,
-     "mean_apr": 99.56,
-     "sd_apr": 18.95,
-     "lower_apr": -40.63,
-     "upper_apr": 239.76,
-     "z": 18.149,
-     "edge_boundary": 25.556,
-     "z_futility": 16.326,
-     "futility_boundary": 25.556,
-     "hedge": 0.167
+     "n": 69,
+     "mean_apr": 87.23,
+     "sd_apr": 18.93,
+     "lower_apr": -48.71,
+     "upper_apr": 223.17,
+     "z": 16.639,
+     "edge_boundary": 25.93,
+     "z_futility": 14.732,
+     "futility_boundary": 25.93,
+     "hedge": 0.161
     }
    },
-   "days_to_edge_at_pace": 120,
-   "last_day": "2026-12-21",
+   "days_to_edge_at_pace": 140,
+   "last_day": "2026-12-24",
    "enabled": true
   }
  ],
