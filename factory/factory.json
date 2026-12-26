@@ -1,8 +1,8 @@
 {
  "v": 1,
- "gen": "2026-12-25T11:58:45Z",
+ "gen": "2026-12-26T11:27:21Z",
  "lab": {
-  "tried": 13553,
+  "tried": 13629,
   "survivors": 117,
   "by_family": {
    "rs_rotation": {
@@ -14,7 +14,7 @@
     "survived": 0
    },
    "donchian": {
-    "tried": 687,
+    "tried": 758,
     "survived": 0
    },
    "meanrev": {
@@ -42,23 +42,23 @@
     "survived": 0
    },
    "ls_xs": {
-    "tried": 77,
+    "tried": 78,
     "survived": 0
    },
    "trend_ens": {
-    "tried": 12,
+    "tried": 13,
     "survived": 0
    },
    "hold_vol": {
-    "tried": 15,
+    "tried": 16,
     "survived": 0
    },
    "sim_grammar": {
-    "tried": 1030,
+    "tried": 1031,
     "survived": 0
    },
    "sim_event": {
-    "tried": 38,
+    "tried": 39,
     "survived": 0
    },
    "sim_setup": {
@@ -78,21 +78,21 @@
     "survived": 0
    }
   },
-  "last_batch": "2026-12-25",
+  "last_batch": "2026-12-26",
   "gates_version": 12,
   "vetoed": 113,
   "retired": 4,
   "funnel": {
-   "tested": 13553,
-   "passed_cheap": 11470,
+   "tested": 13629,
+   "passed_cheap": 11530,
    "passed_audit": 140,
    "waiting_holdout": 14,
    "passed_holdout": 117,
    "vetoed": 113
   },
   "last": {
-   "date": "2026-12-25",
-   "tried": 55,
+   "date": "2026-12-26",
+   "tried": 76,
    "passed": 0
   },
   "studies": [
@@ -108,7 +108,7 @@
   "now": "crisis",
   "fine": "crisis",
   "since": "2026-12-03",
-  "as_of": "2026-12-24"
+  "as_of": "2026-12-25"
  },
  "shortlist": [
   {
@@ -122,7 +122,7 @@
    "enabled": false,
    "live": false,
    "status": "retired",
-   "days": 87.5,
+   "days": 88.5,
    "backtest": {
     "sharpe": 1.132,
     "cagr_pct": 17.32,
@@ -149,7 +149,7 @@
    "deflated_now": 0.6483,
    "trials_now": 258,
    "deflated_alpha_now": 0.0102,
-   "search_k": 2876,
+   "search_k": 2894,
    "rw_p": 1.0,
    "verdict_now": "unproven",
    "verdict_now_why": "does not beat Bitcoin at the same risk over development (-3.4%/yr)",
@@ -295,7 +295,7 @@
    "enabled": false,
    "live": false,
    "status": "retired",
-   "days": 83.5,
+   "days": 84.5,
    "backtest": {
     "sharpe": 1.609,
     "cagr_pct": 31.29,
@@ -321,9 +321,9 @@
    "deflated_at_trial": 0.9932,
    "deflated_now": 0.9084,
    "trials_now": 245,
-   "deflated_alpha_now": 0.1574,
-   "search_k": 2876,
-   "rw_p": 0.991,
+   "deflated_alpha_now": 0.157,
+   "search_k": 2894,
+   "rw_p": 0.9915,
    "verdict_now": "unproven",
    "verdict_now_why": "Romano-Wolf adjusted p 0.991 is above 0.1",
    "bench": {
@@ -469,7 +469,7 @@
    "enabled": false,
    "live": false,
    "status": "retired",
-   "days": 81.5,
+   "days": 82.5,
    "backtest": {
     "sharpe": 1.751,
     "cagr_pct": 32.29,
@@ -495,11 +495,11 @@
    "deflated_at_trial": 0.9979,
    "deflated_now": 0.932,
    "trials_now": 245,
-   "deflated_alpha_now": 0.3323,
-   "search_k": 2876,
-   "rw_p": 0.9486,
+   "deflated_alpha_now": 0.3317,
+   "search_k": 2894,
+   "rw_p": 0.9503,
    "verdict_now": "unproven",
-   "verdict_now_why": "Romano-Wolf adjusted p 0.949 is above 0.1",
+   "verdict_now_why": "Romano-Wolf adjusted p 0.950 is above 0.1",
    "bench": {
     "dev": {
      "days": 3346,
@@ -643,7 +643,7 @@
    "enabled": false,
    "live": false,
    "status": "retired",
-   "days": 68.5,
+   "days": 69.5,
    "backtest": {
     "sharpe": 1.574,
     "cagr_pct": 29.81,
@@ -669,9 +669,9 @@
    "deflated_at_trial": 0.9913,
    "deflated_now": 0.5264,
    "trials_now": 245,
-   "deflated_alpha_now": 0.2487,
-   "search_k": 2876,
-   "rw_p": 0.9925,
+   "deflated_alpha_now": 0.2481,
+   "search_k": 2894,
+   "rw_p": 0.993,
    "verdict_now": "unproven",
    "verdict_now_why": "Romano-Wolf adjusted p 0.993 is above 0.1",
    "bench": {
@@ -720,7 +720,7 @@
      {
       "check": "runs healthy",
       "ok": false,
-      "detail": "fresh, successful runs on 0 of 68 days a run was due (0%, needs 95%)"
+      "detail": "fresh, successful runs on 0 of 69 days a run was due (0%, needs 95%)"
      },
      {
       "check": "orders placed",
@@ -788,7 +788,7 @@
     "same targets as the backtest: engine targets matched the backtest's on 0 of 0 coin-days where either holds something, and named the same coins on 0 of 0 days (needs 80% of each, at least 10 coin-days)",
     "same coins as the backtest: held the same coins as the backtest replay on 0 of 0 days (needs 80%)",
     "return matches the backtest: only 0 paper days to compare with the backtest replay (needs 5)",
-    "runs healthy: fresh, successful runs on 0 of 68 days a run was due (0%, needs 95%)",
+    "runs healthy: fresh, successful runs on 0 of 69 days a run was due (0%, needs 95%)",
     "orders placed: 0 orders filled since enrolment (needs 10)",
     "days invested: held positions on 0 days (needs 15)",
     "edge not confirmed on unseen data (forward: not in the frozen forward set; prereg: not a pre-registered hypothesis; sequential: paper sequential test waiting)"
@@ -796,15 +796,15 @@
   }
  ],
  "honesty": {
-  "as_of": "2026-12-25",
-  "k": 2876,
-  "luck_t": 3.544,
-  "need_t": 5.189,
-  "spa_p": 0.2513715710723192,
-  "rc_p": 0.2533665835411471,
+  "as_of": "2026-12-26",
+  "k": 2894,
+  "luck_t": 3.546,
+  "need_t": 5.191,
+  "spa_p": 0.25213460572576596,
+  "rc_p": 0.2541436464088398,
   "best": "don-b0153ddd",
-  "strategies": 2226,
-  "report": "reports/honesty/2026-12-25.md"
+  "strategies": 2244,
+  "report": "reports/honesty/2026-12-26.md"
  },
  "fleet": {
   "regime": "crisis",
@@ -874,28 +874,28 @@
    "rho": 54.539,
    "plan_days": 365,
    "uses_backtest": false,
-   "paper_days": 89,
-   "evidence_days": 69,
+   "paper_days": 90,
+   "evidence_days": 70,
    "breaches": 0,
    "verdict": "no edge",
    "decided": "2026-12-03",
    "why": "upper bound below 6%/yr against cash on 2026-12-03 (futility 0.1 split over 1)",
    "yardsticks": {
     "cash": {
-     "n": 69,
-     "mean_apr": 0.94,
+     "n": 70,
+     "mean_apr": 0.92,
      "sd_apr": 0.46,
-     "lower_apr": -2.4,
-     "upper_apr": 3.82,
-     "z": 7.282,
-     "edge_boundary": 25.93,
-     "z_futility": -39.385,
-     "futility_boundary": 22.452,
+     "lower_apr": -2.36,
+     "upper_apr": 3.76,
+     "z": 7.335,
+     "edge_boundary": 26.054,
+     "z_futility": -40.351,
+     "futility_boundary": 22.564,
      "hedge": 0.0
     }
    },
    "days_to_edge_at_pace": null,
-   "last_day": "2026-12-24",
+   "last_day": "2026-12-25",
    "enabled": true
   },
   {
@@ -911,40 +911,40 @@
    "rho": 54.539,
    "plan_days": 365,
    "uses_backtest": false,
-   "paper_days": 67,
-   "evidence_days": 47,
+   "paper_days": 68,
+   "evidence_days": 48,
    "breaches": 0,
    "verdict": "continue",
    "decided": null,
-   "why": "not enough evidence either way: own +2.7%/yr (always-valid -124.2 to +129.7); btc +92.3%/yr (always-valid -156.6 to +341.2)",
+   "why": "not enough evidence either way: own +1.3%/yr (always-valid -122.6 to +125.1); btc +86.9%/yr (always-valid -156.3 to +330.1)",
    "yardsticks": {
     "own": {
-     "n": 47,
-     "mean_apr": 2.73,
-     "sd_apr": 13.53,
-     "lower_apr": -124.24,
-     "upper_apr": 129.71,
-     "z": 0.497,
-     "edge_boundary": 23.086,
-     "z_futility": -1.321,
-     "futility_boundary": 23.086,
-     "hedge": -0.042
+     "n": 48,
+     "mean_apr": 1.26,
+     "sd_apr": 13.4,
+     "lower_apr": -122.56,
+     "upper_apr": 125.08,
+     "z": 0.237,
+     "edge_boundary": 23.221,
+     "z_futility": -1.639,
+     "futility_boundary": 23.221,
+     "hedge": -0.039
     },
     "btc": {
-     "n": 47,
-     "mean_apr": 92.35,
-     "sd_apr": 26.52,
-     "lower_apr": -156.55,
-     "upper_apr": 341.24,
-     "z": 8.566,
-     "edge_boundary": 23.086,
-     "z_futility": 7.638,
-     "futility_boundary": 23.086,
-     "hedge": 0.201
+     "n": 48,
+     "mean_apr": 86.89,
+     "sd_apr": 26.31,
+     "lower_apr": -156.32,
+     "upper_apr": 330.09,
+     "z": 8.296,
+     "edge_boundary": 23.221,
+     "z_futility": 7.341,
+     "futility_boundary": 23.221,
+     "hedge": 0.198
     }
    },
    "days_to_edge_at_pace": null,
-   "last_day": "2026-12-24",
+   "last_day": "2026-12-25",
    "enabled": true
   },
   {
@@ -960,40 +960,40 @@
    "rho": 54.539,
    "plan_days": 365,
    "uses_backtest": false,
-   "paper_days": 89,
-   "evidence_days": 69,
+   "paper_days": 90,
+   "evidence_days": 70,
    "breaches": 0,
    "verdict": "continue",
    "decided": null,
-   "why": "not enough evidence either way: own +39.1%/yr (always-valid -36.8 to +114.9); btc +87.2%/yr (always-valid -48.7 to +223.2)",
+   "why": "not enough evidence either way: own +38.2%/yr (always-valid -36.5 to +112.8); btc +84.8%/yr (always-valid -49.0 to +218.7)",
    "yardsticks": {
     "own": {
-     "n": 69,
-     "mean_apr": 39.06,
-     "sd_apr": 10.56,
-     "lower_apr": -36.79,
-     "upper_apr": 114.91,
-     "z": 13.354,
-     "edge_boundary": 25.93,
-     "z_futility": 9.935,
-     "futility_boundary": 25.93,
-     "hedge": 0.04
+     "n": 70,
+     "mean_apr": 38.17,
+     "sd_apr": 10.49,
+     "lower_apr": -36.46,
+     "upper_apr": 112.8,
+     "z": 13.326,
+     "edge_boundary": 26.054,
+     "z_futility": 9.835,
+     "futility_boundary": 26.054,
+     "hedge": 0.039
     },
     "btc": {
-     "n": 69,
-     "mean_apr": 87.23,
-     "sd_apr": 18.93,
-     "lower_apr": -48.71,
-     "upper_apr": 223.17,
-     "z": 16.639,
-     "edge_boundary": 25.93,
-     "z_futility": 14.732,
-     "futility_boundary": 25.93,
-     "hedge": 0.161
+     "n": 70,
+     "mean_apr": 84.82,
+     "sd_apr": 18.83,
+     "lower_apr": -49.05,
+     "upper_apr": 218.69,
+     "z": 16.508,
+     "edge_boundary": 26.054,
+     "z_futility": 14.562,
+     "futility_boundary": 26.054,
+     "hedge": 0.158
     }
    },
-   "days_to_edge_at_pace": 140,
-   "last_day": "2026-12-24",
+   "days_to_edge_at_pace": 146,
+   "last_day": "2026-12-25",
    "enabled": true
   }
  ],
