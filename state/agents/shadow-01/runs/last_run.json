@@ -1,5 +1,5 @@
 {
-  "t": "2026-12-26T01:05:55Z",
+  "t": "2026-12-26T02:05:57Z",
   "agent": "shadow-01",
   "tf": "1d",
   "mode": "paper",
@@ -30,7 +30,7 @@
   "open_proposals": [],
   "throttle": {
     "multiplier": 1.0,
-    "drawdown_pct": 4.371516919864291,
+    "drawdown_pct": 4.315243033937486,
     "halt": false,
     "peak": 1000.0
   },
@@ -44,7 +44,7 @@
     "entered": 0
   },
   "summary": [
-    "BTC weekly Bearish · daily Bearish · data 66 min after the bar close",
+    "BTC weekly Bearish · daily Bearish · data 126 min after the bar close",
     "long-short book: between rebalances (next on 2026-12-31); 16 names held as they drift",
     "evaluated 16 names · 0 triggers · 0 refused · 0 proposed · 0 entered · 16 open"
   ],
@@ -63,7 +63,7 @@
       "vol_m": null,
       "funding_pct": 10.950000000000001,
       "days": 200,
-      "mark": 466.4
+      "mark": 466.83
     },
     {
       "coin": "ZRO",
@@ -79,7 +79,7 @@
       "vol_m": null,
       "funding_pct": 10.950000000000001,
       "days": 200,
-      "mark": 0.63953
+      "mark": 0.63798
     },
     {
       "coin": "ENA",
@@ -95,7 +95,7 @@
       "vol_m": null,
       "funding_pct": 10.950000000000001,
       "days": 200,
-      "mark": 0.13115
+      "mark": 0.131055
     },
     {
       "coin": "PUMP",
@@ -111,7 +111,7 @@
       "vol_m": null,
       "funding_pct": 10.950000000000001,
       "days": 200,
-      "mark": 0.003186
+      "mark": 0.003181
     },
     {
       "coin": "kPEPE",
@@ -125,9 +125,9 @@
       "trigger": null,
       "why": "long leg, held between rebalances",
       "vol_m": null,
-      "funding_pct": -58.8339996,
+      "funding_pct": -39.8802504,
       "days": 200,
-      "mark": 0.003943
+      "mark": 0.003969
     },
     {
       "coin": "LTC",
@@ -141,9 +141,9 @@
       "trigger": null,
       "why": "long leg, held between rebalances",
       "vol_m": null,
-      "funding_pct": 10.950000000000001,
+      "funding_pct": 4.3381272,
       "days": 200,
-      "mark": 42.083
+      "mark": 42.1189
     },
     {
       "coin": "NEAR",
@@ -159,7 +159,7 @@
       "vol_m": null,
       "funding_pct": 10.950000000000001,
       "days": 200,
-      "mark": 2.2597
+      "mark": 2.2714
     },
     {
       "coin": "WLFI",
@@ -173,9 +173,9 @@
       "trigger": null,
       "why": "short leg, held between rebalances",
       "vol_m": null,
-      "funding_pct": -53.83072560000001,
+      "funding_pct": -81.3384396,
       "days": 200,
-      "mark": 0.006728
+      "mark": 0.006655
     },
     {
       "coin": "DOGE",
@@ -189,9 +189,9 @@
       "trigger": null,
       "why": "short leg, held between rebalances",
       "vol_m": null,
-      "funding_pct": 8.8350732,
+      "funding_pct": 10.950000000000001,
       "days": 200,
-      "mark": 0.050105
+      "mark": 0.050145
     },
     {
       "coin": "FARTCOIN",
@@ -207,7 +207,7 @@
       "vol_m": null,
       "funding_pct": 10.950000000000001,
       "days": 200,
-      "mark": 0.06959
+      "mark": 0.06917
     },
     {
       "coin": "PONS",
@@ -223,7 +223,7 @@
       "vol_m": null,
       "funding_pct": 10.950000000000001,
       "days": 117,
-      "mark": 0.13887
+      "mark": 0.13784
     },
     {
       "coin": "SOL",
@@ -239,7 +239,7 @@
       "vol_m": null,
       "funding_pct": 10.950000000000001,
       "days": 200,
-      "mark": 61.15
+      "mark": 61.284
     },
     {
       "coin": "STRK",
@@ -253,9 +253,9 @@
       "trigger": null,
       "why": "long leg, held between rebalances",
       "vol_m": null,
-      "funding_pct": -46.1611704,
+      "funding_pct": -32.970012,
       "days": 200,
-      "mark": 0.06285
+      "mark": 0.06258
     },
     {
       "coin": "SUI",
@@ -269,9 +269,9 @@
       "trigger": null,
       "why": "short leg, held between rebalances",
       "vol_m": null,
-      "funding_pct": -1.1397636,
+      "funding_pct": -7.966344,
       "days": 200,
-      "mark": 0.58715
+      "mark": 0.5878
     },
     {
       "coin": "VVV",
@@ -287,7 +287,7 @@
       "vol_m": null,
       "funding_pct": 10.950000000000001,
       "days": 200,
-      "mark": 32.632
+      "mark": 32.753
     },
     {
       "coin": "XMR",
@@ -301,11 +301,11 @@
       "trigger": null,
       "why": "long leg, held between rebalances",
       "vol_m": null,
-      "funding_pct": -12.489657600000001,
+      "funding_pct": -43.5618156,
       "days": 200,
-      "mark": 410.75
+      "mark": 413.72
     }
   ],
-  "equity": 956.2839733217311,
-  "hours_local": "20:05 EST"
+  "equity": 956.8521328577853,
+  "hours_local": "21:05 EST"
 }
