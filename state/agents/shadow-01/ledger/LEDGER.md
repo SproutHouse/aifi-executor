@@ -1,6 +1,6 @@
 # Ledger
 
-_Rendered 2027-01-01T00:07:15.217952Z in paper mode from state/positions_paper.json and state/ledger/*.jsonl. Do not edit._
+_Rendered 2027-01-01T01:06:08.440094Z in paper mode from state/positions_paper.json and state/ledger/*.jsonl. Do not edit._
 
 ## Open positions
 
@@ -86,49 +86,6 @@ _Rendered 2027-01-01T00:07:15.217952Z in paper mode from state/positions_paper.j
 
 ## Last run
 
-- BTC weekly Bearish · daily Bearish · data 6 min after the bar close
-- long-short book 2026-12-31: 29 names ranked of 30 eligible (top 30 by Hyperliquid volume); long ENA, HYPE, MON, PUMP, STRK, UNI, VVV, ZEC · short ADA, DOGE, NEAR, SOL, SUI, TRUMP, XPL, XRP
-- long-short book: refused at leg formation, so left out of that side's leg today: long INIT (24h volume 1.0M below 1M; open interest 1.0M below 1M; mark vs Binance 10.07%) · short ONDO (funding -71%/yr against shorts beyond -30%), WLD (funding -88%/yr against shorts beyond -30%), kPEPE (funding -85%/yr against shorts beyond -30%)
-- long-short book: no second source for the price band, so it was not checked for 4 of 30 eligible names: LIT (Binance LITUSDT not trading: last trade 394 h ago); VVV (no Binance VVVUSDT pair); XMR (Binance XMRUSDT not trading: last trade 394 h ago); kPEPE (no Binance kPEPEUSDT pair)
-- BNB: target +0% of pot, holding -5% → close
-- BNB [longshort]: closed on target weight zero at 463.98 → +0.12 R
-- DOGE: target -5% of pot, holding -4% → hold
-- ENA: target +5% of pot, holding +4% → hold
-- FARTCOIN: target +0% of pot, holding -4% → close
-- FARTCOIN [longshort]: closed on target weight zero at 0.05994 → +0.10 R
-- LTC: target +0% of pot, holding +4% → close
-- LTC [longshort]: closed on target weight zero at 40 → -0.01 R
-- NEAR: target -5% of pot, holding -6% → decrease
-- NEAR: resized to 5% of pot, stop 4.4798
-- PONS: target +0% of pot, holding +4% → close
-- PONS [longshort]: closed on target weight zero at 0.1112 → -0.21 R
-- PUMP: target +5% of pot, holding +5% → hold
-- SOL: target -5% of pot, holding -4% → hold
-- STRK: target +5% of pot, holding +5% → hold
-- SUI: target -5% of pot, holding -4% → hold
-- VVV: target +5% of pot, holding +5% → hold
-- WLFI: target +0% of pot, holding -4% → close
-- WLFI [longshort]: closed on target weight zero at 0.0063502 → -0.03 R
-- XMR: target +0% of pot, holding +5% → close
-- XMR [longshort]: closed on target weight zero at 397.21 → +0.03 R
-- ZRO: target +0% of pot, holding -4% → close
-- ZRO [longshort]: closed on target weight zero at 0.56594 → +0.36 R
-- kPEPE: target +0% of pot, holding +4% → close
-- kPEPE [longshort]: closed on target weight zero at 0.0037171 → +0.04 R
-- ADA: target -5% of pot, holding -0% → open
-- ADA: ENTERED ADA short [longshort] · book tier S · stop 0.24912 (100.0% away) · size 4.6% of pot at 3x · risk 4.56% of pot
-- HYPE: target +5% of pot, holding +0% → open
-- HYPE: ENTERED HYPE long [longshort] · book tier L · stop 0 (100.0% away) · size 4.6% of pot at 3x · risk 4.56% of pot
-- MON: target +5% of pot, holding +0% → open
-- MON: ENTERED MON long [longshort] · book tier L · stop 0 (100.0% away) · size 4.6% of pot at 3x · risk 4.56% of pot
-- TRUMP: target -5% of pot, holding -0% → open
-- TRUMP: ENTERED TRUMP short [longshort] · book tier S · stop 1.4796 (100.0% away) · size 4.6% of pot at 3x · risk 4.56% of pot
-- UNI: target +5% of pot, holding +0% → open
-- UNI: ENTERED UNI long [longshort] · book tier L · stop 0 (100.0% away) · size 4.6% of pot at 3x · risk 4.56% of pot
-- XPL: target -5% of pot, holding -0% → open
-- XPL: ENTERED XPL short [longshort] · book tier S · stop 0.048006 (100.0% away) · size 4.6% of pot at 3x · risk 4.56% of pot
-- XRP: target -5% of pot, holding -0% → open
-- XRP: ENTERED XRP short [longshort] · book tier S · stop 1.4776 (100.0% away) · size 4.6% of pot at 3x · risk 4.56% of pot
-- ZEC: target +5% of pot, holding +0% → open
-- ZEC: ENTERED ZEC long [longshort] · book tier L · stop 0 (100.0% away) · size 4.6% of pot at 3x · risk 4.56% of pot
-- evaluated 24 names · 0 triggers · 4 refused · 0 proposed · 8 entered · 16 open
+- BTC weekly Bearish · daily Bearish · data 66 min after the bar close
+- long-short book 2026-12-31: the day's book stands (decided 00:06 UTC); long ENA, HYPE, MON, PUMP, STRK, UNI, VVV, ZEC · short ADA, DOGE, NEAR, SOL, SUI, TRUMP, XPL, XRP; nothing pending
+- evaluated 16 names · 0 triggers · 0 refused · 0 proposed · 0 entered · 16 open

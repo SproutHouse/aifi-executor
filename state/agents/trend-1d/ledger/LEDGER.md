@@ -1,6 +1,6 @@
 # Ledger
 
-_Rendered 2027-01-01T00:05:54.850327Z in paper mode from state/positions_paper.json and state/ledger/*.jsonl. Do not edit._
+_Rendered 2027-01-01T01:05:51.069128Z in paper mode from state/positions_paper.json and state/ledger/*.jsonl. Do not edit._
 
 ## Open positions
 
@@ -23,8 +23,7 @@ _Rendered 2027-01-01T00:05:54.850327Z in paper mode from state/positions_paper.j
 
 ## Last run
 
-- BTC weekly Bearish · daily Bearish · data 6 min after the bar close
+- BTC weekly Bearish · daily Bearish · data 66 min after the bar close
 - BTC: target 0% of pot, holding 0% → none
-- ETH: target 20% of pot, holding 0% → open
-- ETH: ENTERED ETH long [trend] · target tier T · stop 1359.4 (15.0% away) · size 19.7% of pot at 1x · risk 2.96% of pot
-- evaluated 2 names · 0 triggers · 0 refused · 0 proposed · 1 entered · 1 open
+- ETH: target 20% of pot, holding 20% → hold
+- evaluated 2 names · 0 triggers · 0 refused · 0 proposed · 0 entered · 1 open
