@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T01:05:51.020903Z",
+  "updated": "2027-01-01T02:05:53.410967Z",
   "mode": "paper",
   "positions": {
     "ETH": {
@@ -21,7 +21,7 @@
       "opened": "2027-01-01T00:05:50Z",
       "opened_ts": 1798761950,
       "last_bar_t": 1798675200,
-      "last_funding_ts": 1798765548,
+      "last_funding_ts": 1798769149,
       "context": {
         "btc_weekly": "Bearish",
         "pair_weekly": "No data",
@@ -50,8 +50,8 @@
       "pair": "@151",
       "token": "UETH",
       "fee_taker_pct": 0.07,
-      "mark": 1592.8,
-      "upnl_pct": -0.4561997123116668
+      "mark": 1589.2,
+      "upnl_pct": -0.6811856999031196
     }
   }
 }

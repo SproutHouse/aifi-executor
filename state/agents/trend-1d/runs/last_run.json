@@ -1,5 +1,5 @@
 {
-  "t": "2027-01-01T01:05:48Z",
+  "t": "2027-01-01T02:05:49Z",
   "agent": "trend-1d",
   "tf": "1d",
   "mode": "paper",
@@ -15,7 +15,7 @@
   "open_proposals": [],
   "throttle": {
     "multiplier": 1.0,
-    "drawdown_pct": 6.569366248310432,
+    "drawdown_pct": 6.61091051693451,
     "halt": false,
     "peak": 1012.864731247214
   },
@@ -29,7 +29,7 @@
     "entered": 0
   },
   "summary": [
-    "BTC weekly Bearish · daily Bearish · data 66 min after the bar close",
+    "BTC weekly Bearish · daily Bearish · data 126 min after the bar close",
     "BTC: target 0% of pot, holding 0% → none",
     "ETH: target 20% of pot, holding 20% → hold",
     "evaluated 2 names · 0 triggers · 0 refused · 0 proposed · 0 entered · 1 open"
@@ -47,9 +47,9 @@
       "trigger": null,
       "why": "close 49372 at or below its 50-day average 53560",
       "vol_m": null,
-      "funding_pct": 5.2612559999999995,
+      "funding_pct": 10.950000000000001,
       "days": 1500,
-      "mark": 49231.2
+      "mark": 49256.0
     },
     {
       "coin": "ETH",
@@ -63,11 +63,11 @@
       "trigger": null,
       "why": "close 1598.8 above its 50-day average 1596.2; volatility 76% → weight 0.39",
       "vol_m": null,
-      "funding_pct": -22.833728400000002,
+      "funding_pct": -2.582448,
       "days": 1500,
-      "mark": 1593.5
+      "mark": 1589.9
     }
   ],
-  "equity": 946.3259374516193,
-  "hours_local": "20:05 EST"
+  "equity": 945.9051502068714,
+  "hours_local": "21:05 EST"
 }
