@@ -1,5 +1,57 @@
 {
-  "updated": "2026-12-31T02:05:55.315049Z",
+  "updated": "2027-01-01T00:05:54.801714Z",
   "mode": "paper",
-  "positions": {}
+  "positions": {
+    "ETH": {
+      "coin": "ETH",
+      "side": "long",
+      "kind": "target",
+      "tier": "T",
+      "mode": "paper",
+      "entry": 1600.0996499999999,
+      "stop": 1360.0847024999998,
+      "initial_stop": 1360.0847024999998,
+      "notional": 187.02820084595564,
+      "sz": 0.11688534576328147,
+      "risk_amt": 28.054230126893344,
+      "leverage": 1,
+      "notional_pct_equity": 19.74308148213637,
+      "entry_fee": 0.13091974059216896,
+      "funding_paid": 0.0,
+      "opened": "2027-01-01T00:05:50Z",
+      "opened_ts": 1798761950,
+      "last_bar_t": 1798675200,
+      "last_funding_ts": 1798761950,
+      "context": {
+        "btc_weekly": "Bearish",
+        "pair_weekly": "No data",
+        "pair_daily": "No data",
+        "h4_range": null,
+        "funding_annual_pct": 4.6601448,
+        "hours_mode": "approval"
+      },
+      "rules": [
+        "LOGIC v1.3",
+        "agent:trend-1d",
+        "trigger:target",
+        "tier:T",
+        "stop:1d-line",
+        "long-only",
+        "book:trend",
+        "target:close 1598.8 above its 50-day average 1596.2; volatility 76%",
+        "venue:spot"
+      ],
+      "stop_cloid": null,
+      "entry_cloid": null,
+      "book": "trend",
+      "benchmark": "ETH",
+      "bench_entry": 1600.2,
+      "venue": "spot",
+      "pair": "@151",
+      "token": "UETH",
+      "fee_taker_pct": 0.07,
+      "mark": 1599.3,
+      "upnl_pct": -0.04997501249375258
+    }
+  }
 }

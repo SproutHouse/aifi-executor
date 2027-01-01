@@ -3,3 +3,7 @@
 {"t": "2026-11-20T00:06:22Z", "coin": "VVV", "kind": "book", "tier": "L", "stage": "leg formation", "detail": [{"check": "universe filters", "ok": false, "detail": "funding 59%/yr against longs above 30%"}]}
 {"t": "2026-12-11T00:06:00Z", "coin": "TAO", "kind": "book", "tier": "S", "stage": "leg formation", "detail": [{"check": "universe filters", "ok": false, "detail": "funding -32%/yr against shorts beyond -30%"}]}
 {"t": "2026-12-18T00:05:55Z", "coin": "STRK", "kind": "book", "tier": "S", "stage": "leg formation", "detail": [{"check": "universe filters", "ok": false, "detail": "funding -61%/yr against shorts beyond -30%"}]}
+{"t": "2027-01-01T00:06:04Z", "coin": "INIT", "kind": "book", "tier": "L", "stage": "leg formation", "detail": [{"check": "universe filters", "ok": false, "detail": "24h volume 1.0M below 1M; open interest 1.0M below 1M"}, {"check": "price sanity band", "ok": false, "detail": "mark vs Binance 10.07%"}]}
+{"t": "2027-01-01T00:06:04Z", "coin": "ONDO", "kind": "book", "tier": "S", "stage": "leg formation", "detail": [{"check": "universe filters", "ok": false, "detail": "funding -71%/yr against shorts beyond -30%"}]}
+{"t": "2027-01-01T00:06:04Z", "coin": "WLD", "kind": "book", "tier": "S", "stage": "leg formation", "detail": [{"check": "universe filters", "ok": false, "detail": "funding -88%/yr against shorts beyond -30%"}]}
+{"t": "2027-01-01T00:06:04Z", "coin": "kPEPE", "kind": "book", "tier": "S", "stage": "leg formation", "detail": [{"check": "universe filters", "ok": false, "detail": "funding -85%/yr against shorts beyond -30%"}]}
