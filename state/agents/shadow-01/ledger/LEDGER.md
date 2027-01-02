@@ -1,6 +1,6 @@
 # Ledger
 
-_Rendered 2027-01-02T00:06:09.113918Z in paper mode from state/positions_paper.json and state/ledger/*.jsonl. Do not edit._
+_Rendered 2027-01-02T01:06:10.755667Z in paper mode from state/positions_paper.json and state/ledger/*.jsonl. Do not edit._
 
 ## Open positions
 
@@ -86,6 +86,6 @@ _Rendered 2027-01-02T00:06:09.113918Z in paper mode from state/positions_paper.j
 
 ## Last run
 
-- BTC weekly Bearish · daily Bearish · data 6 min after the bar close
+- BTC weekly Bearish · daily Bearish · data 66 min after the bar close
 - long-short book: between rebalances (next on 2027-01-07); 16 names held as they drift
 - evaluated 16 names · 0 triggers · 0 refused · 0 proposed · 0 entered · 16 open
