@@ -1,5 +1,5 @@
 {
-  "t": "2027-01-01T02:05:49Z",
+  "t": "2027-01-02T00:05:47Z",
   "agent": "trend-1d",
   "tf": "1d",
   "mode": "paper",
@@ -9,13 +9,11 @@
   "failed": false,
   "btc_weekly": "Bearish",
   "btc_daily": "Bearish",
-  "positions": [
-    "ETH"
-  ],
+  "positions": [],
   "open_proposals": [],
   "throttle": {
     "multiplier": 1.0,
-    "drawdown_pct": 6.61091051693451,
+    "drawdown_pct": 7.135983912044291,
     "halt": false,
     "peak": 1012.864731247214
   },
@@ -29,10 +27,11 @@
     "entered": 0
   },
   "summary": [
-    "BTC weekly Bearish · daily Bearish · data 126 min after the bar close",
+    "BTC weekly Bearish · daily Bearish · data 6 min after the bar close",
     "BTC: target 0% of pot, holding 0% → none",
-    "ETH: target 20% of pot, holding 20% → hold",
-    "evaluated 2 names · 0 triggers · 0 refused · 0 proposed · 0 entered · 1 open"
+    "ETH: target 0% of pot, holding 19% → close",
+    "ETH [trend]: closed on below its average at 1542.9 → -0.25 R · -0.02 R vs ETH",
+    "evaluated 2 names · 0 triggers · 0 refused · 0 proposed · 0 entered · 0 open"
   ],
   "readings": [
     {
@@ -43,13 +42,13 @@
       "h4": null,
       "range": null,
       "line": null,
-      "close": 49372.0,
+      "close": 47359.0,
       "trigger": null,
-      "why": "close 49372 at or below its 50-day average 53560",
+      "why": "close 47359 at or below its 50-day average 53078",
       "vol_m": null,
-      "funding_pct": 10.950000000000001,
+      "funding_pct": 1.4933172,
       "days": 1500,
-      "mark": 49256.0
+      "mark": 47255.0
     },
     {
       "coin": "ETH",
@@ -59,15 +58,15 @@
       "h4": null,
       "range": null,
       "line": null,
-      "close": 1598.8,
+      "close": 1549.6,
       "trigger": null,
-      "why": "close 1598.8 above its 50-day average 1596.2; volatility 76% → weight 0.39",
+      "why": "close 1549.6 at or below its 50-day average 1586.8",
       "vol_m": null,
-      "funding_pct": -2.582448,
+      "funding_pct": -5.4734232,
       "days": 1500,
-      "mark": 1589.9
+      "mark": 1544.6
     }
   ],
-  "equity": 945.9051502068714,
-  "hours_local": "21:05 EST"
+  "equity": 940.3704070373044,
+  "hours_local": "19:05 EST"
 }
